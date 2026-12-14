@@ -1,0 +1,487 @@
+{
+ "_note": "সব বাংলা বাক্য মালিকের পর্যালোচনা বাকি। All Bangla text awaits owner review. Item kinds: hat, dress, shoes, bangles, necklace, glasses, umbrella, balloon, ribbon, flower.",
+ "levels": [
+  {
+   "id": "L01",
+   "title": "টুপির দোকান",
+   "story": "মেলায় যাওয়ার আগে পুতুলের জন্য টুপি বাছাই করি।",
+   "rungs": [
+    "{color} {item}",
+    "{color} {item} দাও",
+    "আমাকে {color} {item} দাও",
+    "দয়া করে আমাকে {color} {item} দাও"
+   ],
+   "slots": {
+    "color": [
+     {
+      "text": "লাল",
+      "value": "#d62839"
+     },
+     {
+      "text": "নীল",
+      "value": "#2a6fdb"
+     },
+     {
+      "text": "হলুদ",
+      "value": "#f2c230"
+     },
+     {
+      "text": "সবুজ",
+      "value": "#2e9e5b"
+     },
+     {
+      "text": "বেগুনি",
+      "value": "#8a4fd1"
+     }
+    ],
+    "item": [
+     {
+      "text": "টুপি",
+      "kind": "hat"
+     }
+    ]
+   },
+   "roundsToComplete": 8
+  },
+  {
+   "id": "L02",
+   "title": "সাজের আয়োজন",
+   "story": "এবার পুতুলকে সুন্দর করে সাজাই।",
+   "rungs": [
+    "{color} {item}",
+    "{color} {item} পরাও",
+    "মেয়েটিকে {color} {item} পরাও",
+    "দয়া করে মেয়েটিকে {color} {item} পরাও"
+   ],
+   "slots": {
+    "color": [
+     {
+      "text": "লাল",
+      "value": "#d62839"
+     },
+     {
+      "text": "নীল",
+      "value": "#2a6fdb"
+     },
+     {
+      "text": "হলুদ",
+      "value": "#f2c230"
+     },
+     {
+      "text": "সবুজ",
+      "value": "#2e9e5b"
+     },
+     {
+      "text": "বেগুনি",
+      "value": "#8a4fd1"
+     }
+    ],
+    "item": [
+     {
+      "text": "টুপি",
+      "kind": "hat"
+     },
+     {
+      "text": "জামা",
+      "kind": "dress"
+     }
+    ]
+   },
+   "roundsToComplete": 8
+  },
+  {
+   "id": "L03",
+   "title": "নতুন জুতা",
+   "story": "মেলায় অনেক হাঁটতে হবে, তাই নতুন জুতা চাই।",
+   "rungs": [
+    "{color} {item}",
+    "{color} {item} পরাও",
+    "এবার {color} {item} পরাও",
+    "পুতুলকে এবার {color} {item} পরাও"
+   ],
+   "slots": {
+    "color": [
+     {
+      "text": "লাল",
+      "value": "#d62839"
+     },
+     {
+      "text": "নীল",
+      "value": "#2a6fdb"
+     },
+     {
+      "text": "হলুদ",
+      "value": "#f2c230"
+     },
+     {
+      "text": "সবুজ",
+      "value": "#2e9e5b"
+     },
+     {
+      "text": "কালো",
+      "value": "#2d2d2d"
+     }
+    ],
+    "item": [
+     {
+      "text": "জুতা",
+      "kind": "shoes"
+     },
+     {
+      "text": "জামা",
+      "kind": "dress"
+     }
+    ]
+   },
+   "roundsToComplete": 8
+  },
+  {
+   "id": "L04",
+   "title": "চুড়ির দোকান",
+   "story": "পথে চুড়ি আর মালার দোকান দেখি।",
+   "rungs": [
+    "{color} {item}",
+    "{color} {item} কিনি",
+    "আমি {color} {item} কিনি",
+    "আমি মেলায় {color} {item} কিনি"
+   ],
+   "slots": {
+    "color": [
+     {
+      "text": "লাল",
+      "value": "#d62839"
+     },
+     {
+      "text": "নীল",
+      "value": "#2a6fdb"
+     },
+     {
+      "text": "সবুজ",
+      "value": "#2e9e5b"
+     },
+     {
+      "text": "গোলাপি",
+      "value": "#ff5fa2"
+     },
+     {
+      "text": "হলুদ",
+      "value": "#f2c230"
+     }
+    ],
+    "item": [
+     {
+      "text": "চুড়ি",
+      "kind": "bangles"
+     },
+     {
+      "text": "মালা",
+      "kind": "necklace"
+     }
+    ]
+   },
+   "roundsToComplete": 8
+  },
+  {
+   "id": "L05",
+   "title": "চুলে ফিতা",
+   "story": "একটু থামি, চুলে ফিতা আর ফুল দিই।",
+   "rungs": [
+    "{color} {item}",
+    "{color} {item} দাও",
+    "চুলে {color} {item} দাও"
+   ],
+   "slots": {
+    "color": [
+     {
+      "text": "লাল",
+      "value": "#d62839"
+     },
+     {
+      "text": "নীল",
+      "value": "#2a6fdb"
+     },
+     {
+      "text": "হলুদ",
+      "value": "#f2c230"
+     },
+     {
+      "text": "গোলাপি",
+      "value": "#ff5fa2"
+     },
+     {
+      "text": "বেগুনি",
+      "value": "#8a4fd1"
+     }
+    ],
+    "item": [
+     {
+      "text": "ফিতা",
+      "kind": "ribbon"
+     },
+     {
+      "text": "ফুল",
+      "kind": "flower"
+     }
+    ]
+   },
+   "roundsToComplete": 6
+  },
+  {
+   "id": "L06",
+   "title": "রোদের চশমা",
+   "story": "বাইরে খুব রোদ, চোখে চশমা দিই।",
+   "rungs": [
+    "{color} {item}",
+    "{color} {item} পরাও",
+    "রোদে {color} {item} পরাও",
+    "রোদ উঠেছে, {color} {item} পরাও"
+   ],
+   "slots": {
+    "color": [
+     {
+      "text": "লাল",
+      "value": "#d62839"
+     },
+     {
+      "text": "নীল",
+      "value": "#2a6fdb"
+     },
+     {
+      "text": "হলুদ",
+      "value": "#f2c230"
+     },
+     {
+      "text": "কালো",
+      "value": "#2d2d2d"
+     },
+     {
+      "text": "বেগুনি",
+      "value": "#8a4fd1"
+     }
+    ],
+    "item": [
+     {
+      "text": "চশমা",
+      "kind": "glasses"
+     },
+     {
+      "text": "টুপি",
+      "kind": "hat"
+     }
+    ]
+   },
+   "roundsToComplete": 8
+  },
+  {
+   "id": "L07",
+   "title": "বৃষ্টি এলো",
+   "story": "হঠাৎ বৃষ্টি! ছাতা আর জুতা লাগবে।",
+   "rungs": [
+    "{color} {item}",
+    "{color} {item} দাও",
+    "তাড়াতাড়ি {color} {item} দাও",
+    "বৃষ্টি এলো, তাড়াতাড়ি {color} {item} দাও"
+   ],
+   "slots": {
+    "color": [
+     {
+      "text": "লাল",
+      "value": "#d62839"
+     },
+     {
+      "text": "নীল",
+      "value": "#2a6fdb"
+     },
+     {
+      "text": "হলুদ",
+      "value": "#f2c230"
+     },
+     {
+      "text": "সবুজ",
+      "value": "#2e9e5b"
+     },
+     {
+      "text": "কালো",
+      "value": "#2d2d2d"
+     }
+    ],
+    "item": [
+     {
+      "text": "ছাতা",
+      "kind": "umbrella"
+     },
+     {
+      "text": "জুতা",
+      "kind": "shoes"
+     }
+    ]
+   },
+   "roundsToComplete": 8
+  },
+  {
+   "id": "L08",
+   "title": "মেলায় বেলুন",
+   "story": "মেলায় পৌঁছে গেছি! বেলুন আর ফুল কিনি।",
+   "rungs": [
+    "{color} {item}",
+    "{color} {item} নাও",
+    "একটা {color} {item} নাও"
+   ],
+   "slots": {
+    "color": [
+     {
+      "text": "লাল",
+      "value": "#d62839"
+     },
+     {
+      "text": "নীল",
+      "value": "#2a6fdb"
+     },
+     {
+      "text": "হলুদ",
+      "value": "#f2c230"
+     },
+     {
+      "text": "সবুজ",
+      "value": "#2e9e5b"
+     },
+     {
+      "text": "গোলাপি",
+      "value": "#ff5fa2"
+     },
+     {
+      "text": "কমলা",
+      "value": "#f57c1f"
+     }
+    ],
+    "item": [
+     {
+      "text": "বেলুন",
+      "kind": "balloon"
+     },
+     {
+      "text": "ফুল",
+      "kind": "flower"
+     }
+    ]
+   },
+   "roundsToComplete": 6
+  },
+  {
+   "id": "L09",
+   "title": "দুটো জিনিস",
+   "story": "এবার একসাথে দুটো জিনিস পরাই।",
+   "rungs": [
+    "{color} {item} পরাও",
+    "{color} {item} আর {color2} {item2}",
+    "{color} {item} আর {color2} {item2} পরাও",
+    "এবার {color} {item} আর {color2} {item2} পরাও"
+   ],
+   "slots": {
+    "color": [
+     {
+      "text": "লাল",
+      "value": "#d62839"
+     },
+     {
+      "text": "নীল",
+      "value": "#2a6fdb"
+     },
+     {
+      "text": "হলুদ",
+      "value": "#f2c230"
+     },
+     {
+      "text": "সবুজ",
+      "value": "#2e9e5b"
+     },
+     {
+      "text": "বেগুনি",
+      "value": "#8a4fd1"
+     }
+    ],
+    "item": [
+     {
+      "text": "টুপি",
+      "kind": "hat"
+     },
+     {
+      "text": "জামা",
+      "kind": "dress"
+     },
+     {
+      "text": "জুতা",
+      "kind": "shoes"
+     },
+     {
+      "text": "মালা",
+      "kind": "necklace"
+     }
+    ]
+   },
+   "roundsToComplete": 8
+  },
+  {
+   "id": "L10",
+   "title": "মেলায় চলো",
+   "story": "সাজ শেষ! এবার পুতুল মেলায় যাবে।",
+   "rungs": [
+    "{color} {item} পরাও",
+    "{color} {item} পরে মেলায় যাই",
+    "চলো {color} {item} পরে মেলায় যাই",
+    "{color} {item} আর {color2} {item2} পরে মেলায় যাই"
+   ],
+   "slots": {
+    "color": [
+     {
+      "text": "লাল",
+      "value": "#d62839"
+     },
+     {
+      "text": "নীল",
+      "value": "#2a6fdb"
+     },
+     {
+      "text": "হলুদ",
+      "value": "#f2c230"
+     },
+     {
+      "text": "সবুজ",
+      "value": "#2e9e5b"
+     },
+     {
+      "text": "বেগুনি",
+      "value": "#8a4fd1"
+     }
+    ],
+    "item": [
+     {
+      "text": "জামা",
+      "kind": "dress"
+     },
+     {
+      "text": "টুপি",
+      "kind": "hat"
+     },
+     {
+      "text": "জুতা",
+      "kind": "shoes"
+     },
+     {
+      "text": "মালা",
+      "kind": "necklace"
+     },
+     {
+      "text": "চুড়ি",
+      "kind": "bangles"
+     },
+     {
+      "text": "চশমা",
+      "kind": "glasses"
+     }
+    ]
+   },
+   "roundsToComplete": 8
+  }
+ ]
+}
