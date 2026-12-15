@@ -1,5 +1,5 @@
 {
- "_note": "সব বাংলা বাক্য মালিকের পর্যালোচনা বাকি। All Bangla text awaits owner review. Item kinds: hat, dress, shoes, bangles, necklace, glasses, umbrella, balloon, ribbon, flower.",
+ "_note": "বাংলা পড়া ও সাজানোর ১০০টি পর্ব। প্রথম পর্বগুলো সহজ, পরে ধীরে ধীরে দীর্ঘ বাক্য ও বেশি রঙ-জিনিস যুক্ত হয়েছে।",
  "levels": [
   {
    "id": "L01",
@@ -482,6 +482,5340 @@
     ]
    },
    "roundsToComplete": 8
+  },
+  {
+   "id": "L11",
+   "title": "হাটের পথে • পর্ব",
+   "story": "হাটের পথে সাজের জিনিসের নাম পড়ি। একটা রঙিন জিনিস বাছি ও পড়া শেষ করি।",
+   "rungs": [
+    "{color} {item}",
+    "{color} {item} ও {color2} {item2}",
+    "পুতুলকে {color} {item} ও {color2} {item2} পরাও",
+    "আজ পুতুলকে {color} {item} ও {color2} {item2} পরাও"
+   ],
+   "slots": {
+    "color": [
+     {
+      "text": "লাল",
+      "value": "#d62839"
+     },
+     {
+      "text": "নীল",
+      "value": "#2a6fdb"
+     },
+     {
+      "text": "হলুদ",
+      "value": "#f2c230"
+     },
+     {
+      "text": "সবুজ",
+      "value": "#2e9e5b"
+     },
+     {
+      "text": "বেগুনি",
+      "value": "#8a4fd1"
+     }
+    ],
+    "item": [
+     {
+      "text": "টুপি",
+      "kind": "hat"
+     },
+     {
+      "text": "জুতা",
+      "kind": "shoes"
+     }
+    ]
+   },
+   "roundsToComplete": 6,
+   "startRung": 1
+  },
+  {
+   "id": "L12",
+   "title": "গ্রামের মাঠ • পর্ব",
+   "story": "মাঠ পেরিয়ে মেলা দেখতে প্রস্তুতি নি। বাক্য পড়ে ঠিক জিনিসটি পুতুলকে দিই।",
+   "rungs": [
+    "{color} {item}",
+    "{color} {item} দাও",
+    "পুতুলকে {color} {item} দাও",
+    "দয়া করে পুতুলকে {color} {item} দাও"
+   ],
+   "slots": {
+    "color": [
+     {
+      "text": "লাল",
+      "value": "#d62839"
+     },
+     {
+      "text": "নীল",
+      "value": "#2a6fdb"
+     },
+     {
+      "text": "হলুদ",
+      "value": "#f2c230"
+     },
+     {
+      "text": "সবুজ",
+      "value": "#2e9e5b"
+     },
+     {
+      "text": "বেগুনি",
+      "value": "#8a4fd1"
+     }
+    ],
+    "item": [
+     {
+      "text": "চুড়ি",
+      "kind": "bangles"
+     },
+     {
+      "text": "চশমা",
+      "kind": "glasses"
+     }
+    ]
+   },
+   "roundsToComplete": 6,
+   "startRung": 1
+  },
+  {
+   "id": "L13",
+   "title": "রঙের কারবার • পর্ব",
+   "story": "দোকানের রঙিন জিনিসগুলো চিনি। ধীরেসুস্থে পড়ি, তারপর সাজের জিনিস বাছি।",
+   "rungs": [
+    "{color} {item}",
+    "{color} {item} পরাও",
+    "পুতুলের জন্য {color} {item} পরাও",
+    "সাবধানে পুতুলের জন্য {color} {item} পরাও"
+   ],
+   "slots": {
+    "color": [
+     {
+      "text": "লাল",
+      "value": "#d62839"
+     },
+     {
+      "text": "নীল",
+      "value": "#2a6fdb"
+     },
+     {
+      "text": "হলুদ",
+      "value": "#f2c230"
+     },
+     {
+      "text": "সবুজ",
+      "value": "#2e9e5b"
+     },
+     {
+      "text": "বেগুনি",
+      "value": "#8a4fd1"
+     }
+    ],
+    "item": [
+     {
+      "text": "ছাতা",
+      "kind": "umbrella"
+     },
+     {
+      "text": "ফিতা",
+      "kind": "ribbon"
+     }
+    ]
+   },
+   "roundsToComplete": 6,
+   "startRung": 1
+  },
+  {
+   "id": "L14",
+   "title": "সাজের ঘর • পর্ব",
+   "story": "পুতুলকে সুন্দর সাজানোর পালা। সঠিক রঙ আর নাম মিলিয়ে পুতুল সাজাই।",
+   "rungs": [
+    "{color} {item}",
+    "{color} {item} ও {color2} {item2}",
+    "পুতুলকে {color} {item} ও {color2} {item2} পরাও",
+    "আজ পুতুলকে {color} {item} ও {color2} {item2} পরাও"
+   ],
+   "slots": {
+    "color": [
+     {
+      "text": "লাল",
+      "value": "#d62839"
+     },
+     {
+      "text": "নীল",
+      "value": "#2a6fdb"
+     },
+     {
+      "text": "হলুদ",
+      "value": "#f2c230"
+     },
+     {
+      "text": "সবুজ",
+      "value": "#2e9e5b"
+     },
+     {
+      "text": "বেগুনি",
+      "value": "#8a4fd1"
+     }
+    ],
+    "item": [
+     {
+      "text": "ফুল",
+      "kind": "flower"
+     },
+     {
+      "text": "জামা",
+      "kind": "dress"
+     }
+    ]
+   },
+   "roundsToComplete": 6,
+   "startRung": 1
+  },
+  {
+   "id": "L15",
+   "title": "পাখির ডাক • পর্ব",
+   "story": "পাখির ডাকে পুতুল গল্পের পথে এগোয়। আজকের পড়া একটু বেশি, সাবধানে চেষ্টা করি।",
+   "rungs": [
+    "{color} {item}",
+    "{color} {item} দাও",
+    "পুতুলকে {color} {item} দাও",
+    "দয়া করে পুতুলকে {color} {item} দাও"
+   ],
+   "slots": {
+    "color": [
+     {
+      "text": "লাল",
+      "value": "#d62839"
+     },
+     {
+      "text": "নীল",
+      "value": "#2a6fdb"
+     },
+     {
+      "text": "হলুদ",
+      "value": "#f2c230"
+     },
+     {
+      "text": "সবুজ",
+      "value": "#2e9e5b"
+     },
+     {
+      "text": "বেগুনি",
+      "value": "#8a4fd1"
+     }
+    ],
+    "item": [
+     {
+      "text": "জুতা",
+      "kind": "shoes"
+     },
+     {
+      "text": "মালা",
+      "kind": "necklace"
+     }
+    ]
+   },
+   "roundsToComplete": 6,
+   "startRung": 1
+  },
+  {
+   "id": "L16",
+   "title": "নদীর পাড় • পর্ব",
+   "story": "নদীর ধারে দাঁড়িয়ে নতুন জিনিস বাছি। একটা রঙিন জিনিস বাছি ও পড়া শেষ করি।",
+   "rungs": [
+    "{color} {item}",
+    "{color} {item} পরাও",
+    "পুতুলের জন্য {color} {item} পরাও",
+    "সাবধানে পুতুলের জন্য {color} {item} পরাও"
+   ],
+   "slots": {
+    "color": [
+     {
+      "text": "লাল",
+      "value": "#d62839"
+     },
+     {
+      "text": "নীল",
+      "value": "#2a6fdb"
+     },
+     {
+      "text": "হলুদ",
+      "value": "#f2c230"
+     },
+     {
+      "text": "সবুজ",
+      "value": "#2e9e5b"
+     },
+     {
+      "text": "বেগুনি",
+      "value": "#8a4fd1"
+     }
+    ],
+    "item": [
+     {
+      "text": "চশমা",
+      "kind": "glasses"
+     },
+     {
+      "text": "বেলুন",
+      "kind": "balloon"
+     }
+    ]
+   },
+   "roundsToComplete": 6,
+   "startRung": 1
+  },
+  {
+   "id": "L17",
+   "title": "আমগাছের ছায়া • পর্ব",
+   "story": "গাছের ছায়ায় একটু বিশ্রাম ও পড়া। বাক্য পড়ে ঠিক জিনিসটি পুতুলকে দিই।",
+   "rungs": [
+    "{color} {item}",
+    "{color} {item} ও {color2} {item2}",
+    "পুতুলকে {color} {item} ও {color2} {item2} পরাও",
+    "আজ পুতুলকে {color} {item} ও {color2} {item2} পরাও"
+   ],
+   "slots": {
+    "color": [
+     {
+      "text": "লাল",
+      "value": "#d62839"
+     },
+     {
+      "text": "নীল",
+      "value": "#2a6fdb"
+     },
+     {
+      "text": "হলুদ",
+      "value": "#f2c230"
+     },
+     {
+      "text": "সবুজ",
+      "value": "#2e9e5b"
+     },
+     {
+      "text": "বেগুনি",
+      "value": "#8a4fd1"
+     }
+    ],
+    "item": [
+     {
+      "text": "ফিতা",
+      "kind": "ribbon"
+     },
+     {
+      "text": "টুপি",
+      "kind": "hat"
+     }
+    ]
+   },
+   "roundsToComplete": 6,
+   "startRung": 1
+  },
+  {
+   "id": "L18",
+   "title": "সূর্যের আলো • পর্ব",
+   "story": "প্রভাতে রোদ দেখে পুতুলের সাজ ঠিক করি। ধীরেসুস্থে পড়ি, তারপর সাজের জিনিস বাছি।",
+   "rungs": [
+    "{color} {item}",
+    "{color} {item} দাও",
+    "পুতুলকে {color} {item} দাও",
+    "দয়া করে পুতুলকে {color} {item} দাও"
+   ],
+   "slots": {
+    "color": [
+     {
+      "text": "লাল",
+      "value": "#d62839"
+     },
+     {
+      "text": "নীল",
+      "value": "#2a6fdb"
+     },
+     {
+      "text": "হলুদ",
+      "value": "#f2c230"
+     },
+     {
+      "text": "সবুজ",
+      "value": "#2e9e5b"
+     },
+     {
+      "text": "বেগুনি",
+      "value": "#8a4fd1"
+     }
+    ],
+    "item": [
+     {
+      "text": "জামা",
+      "kind": "dress"
+     },
+     {
+      "text": "চুড়ি",
+      "kind": "bangles"
+     }
+    ]
+   },
+   "roundsToComplete": 6,
+   "startRung": 1
+  },
+  {
+   "id": "L19",
+   "title": "বাজারের ভিড় • পর্ব",
+   "story": "বাজারে সবাই জিনিস বাছছে। সঠিক রঙ আর নাম মিলিয়ে পুতুল সাজাই।",
+   "rungs": [
+    "{color} {item}",
+    "{color} {item} পরাও",
+    "পুতুলের জন্য {color} {item} পরাও",
+    "সাবধানে পুতুলের জন্য {color} {item} পরাও"
+   ],
+   "slots": {
+    "color": [
+     {
+      "text": "লাল",
+      "value": "#d62839"
+     },
+     {
+      "text": "নীল",
+      "value": "#2a6fdb"
+     },
+     {
+      "text": "হলুদ",
+      "value": "#f2c230"
+     },
+     {
+      "text": "সবুজ",
+      "value": "#2e9e5b"
+     },
+     {
+      "text": "বেগুনি",
+      "value": "#8a4fd1"
+     }
+    ],
+    "item": [
+     {
+      "text": "মালা",
+      "kind": "necklace"
+     },
+     {
+      "text": "ছাতা",
+      "kind": "umbrella"
+     }
+    ]
+   },
+   "roundsToComplete": 6,
+   "startRung": 1
+  },
+  {
+   "id": "L20",
+   "title": "মেলার আনন্দ • চূড়া",
+   "story": "মেলায় আনন্দের শেষ প্রস্তুতি নি। আজকের পড়া একটু বেশি, সাবধানে চেষ্টা করি।",
+   "rungs": [
+    "{color} {item}",
+    "{color} {item} ও {color2} {item2}",
+    "পুতুলকে {color} {item} ও {color2} {item2} পরাও",
+    "আজ পুতুলকে {color} {item} ও {color2} {item2} পরাও"
+   ],
+   "slots": {
+    "color": [
+     {
+      "text": "লাল",
+      "value": "#d62839"
+     },
+     {
+      "text": "নীল",
+      "value": "#2a6fdb"
+     },
+     {
+      "text": "হলুদ",
+      "value": "#f2c230"
+     },
+     {
+      "text": "সবুজ",
+      "value": "#2e9e5b"
+     },
+     {
+      "text": "বেগুনি",
+      "value": "#8a4fd1"
+     }
+    ],
+    "item": [
+     {
+      "text": "বেলুন",
+      "kind": "balloon"
+     },
+     {
+      "text": "ফুল",
+      "kind": "flower"
+     }
+    ]
+   },
+   "roundsToComplete": 8,
+   "startRung": 1
+  },
+  {
+   "id": "L21",
+   "title": "হাটের পথে • পর্ব",
+   "story": "হাটের পথে সাজের জিনিসের নাম পড়ি। একটা রঙিন জিনিস বাছি ও পড়া শেষ করি।",
+   "rungs": [
+    "{color} {item}",
+    "{color} {item} দাও",
+    "পুতুলকে {color} {item} দাও",
+    "দয়া করে পুতুলকে {color} {item} দাও"
+   ],
+   "slots": {
+    "color": [
+     {
+      "text": "লাল",
+      "value": "#d62839"
+     },
+     {
+      "text": "নীল",
+      "value": "#2a6fdb"
+     },
+     {
+      "text": "হলুদ",
+      "value": "#f2c230"
+     },
+     {
+      "text": "সবুজ",
+      "value": "#2e9e5b"
+     },
+     {
+      "text": "বেগুনি",
+      "value": "#8a4fd1"
+     }
+    ],
+    "item": [
+     {
+      "text": "টুপি",
+      "kind": "hat"
+     },
+     {
+      "text": "জুতা",
+      "kind": "shoes"
+     }
+    ]
+   },
+   "roundsToComplete": 8,
+   "startRung": 1
+  },
+  {
+   "id": "L22",
+   "title": "গ্রামের মাঠ • পর্ব",
+   "story": "মাঠ পেরিয়ে মেলা দেখতে প্রস্তুতি নি। বাক্য পড়ে ঠিক জিনিসটি পুতুলকে দিই।",
+   "rungs": [
+    "{color} {item}",
+    "{color} {item} পরাও",
+    "পুতুলের জন্য {color} {item} পরাও",
+    "সাবধানে পুতুলের জন্য {color} {item} পরাও"
+   ],
+   "slots": {
+    "color": [
+     {
+      "text": "লাল",
+      "value": "#d62839"
+     },
+     {
+      "text": "নীল",
+      "value": "#2a6fdb"
+     },
+     {
+      "text": "হলুদ",
+      "value": "#f2c230"
+     },
+     {
+      "text": "সবুজ",
+      "value": "#2e9e5b"
+     },
+     {
+      "text": "বেগুনি",
+      "value": "#8a4fd1"
+     }
+    ],
+    "item": [
+     {
+      "text": "চুড়ি",
+      "kind": "bangles"
+     },
+     {
+      "text": "চশমা",
+      "kind": "glasses"
+     }
+    ]
+   },
+   "roundsToComplete": 8,
+   "startRung": 1
+  },
+  {
+   "id": "L23",
+   "title": "রঙের কারবার • পর্ব",
+   "story": "দোকানের রঙিন জিনিসগুলো চিনি। ধীরেসুস্থে পড়ি, তারপর সাজের জিনিস বাছি।",
+   "rungs": [
+    "{color} {item}",
+    "{color} {item} ও {color2} {item2}",
+    "পুতুলকে {color} {item} ও {color2} {item2} পরাও",
+    "আজ পুতুলকে {color} {item} ও {color2} {item2} পরাও"
+   ],
+   "slots": {
+    "color": [
+     {
+      "text": "লাল",
+      "value": "#d62839"
+     },
+     {
+      "text": "নীল",
+      "value": "#2a6fdb"
+     },
+     {
+      "text": "হলুদ",
+      "value": "#f2c230"
+     },
+     {
+      "text": "সবুজ",
+      "value": "#2e9e5b"
+     },
+     {
+      "text": "বেগুনি",
+      "value": "#8a4fd1"
+     }
+    ],
+    "item": [
+     {
+      "text": "ছাতা",
+      "kind": "umbrella"
+     },
+     {
+      "text": "ফিতা",
+      "kind": "ribbon"
+     }
+    ]
+   },
+   "roundsToComplete": 8,
+   "startRung": 1
+  },
+  {
+   "id": "L24",
+   "title": "সাজের ঘর • পর্ব",
+   "story": "পুতুলকে সুন্দর সাজানোর পালা। সঠিক রঙ আর নাম মিলিয়ে পুতুল সাজাই।",
+   "rungs": [
+    "{color} {item}",
+    "{color} {item} দাও",
+    "পুতুলকে {color} {item} দাও",
+    "দয়া করে পুতুলকে {color} {item} দাও"
+   ],
+   "slots": {
+    "color": [
+     {
+      "text": "লাল",
+      "value": "#d62839"
+     },
+     {
+      "text": "নীল",
+      "value": "#2a6fdb"
+     },
+     {
+      "text": "হলুদ",
+      "value": "#f2c230"
+     },
+     {
+      "text": "সবুজ",
+      "value": "#2e9e5b"
+     },
+     {
+      "text": "বেগুনি",
+      "value": "#8a4fd1"
+     }
+    ],
+    "item": [
+     {
+      "text": "ফুল",
+      "kind": "flower"
+     },
+     {
+      "text": "জামা",
+      "kind": "dress"
+     }
+    ]
+   },
+   "roundsToComplete": 8,
+   "startRung": 1
+  },
+  {
+   "id": "L25",
+   "title": "পাখির ডাক • পর্ব",
+   "story": "পাখির ডাকে পুতুল গল্পের পথে এগোয়। আজকের পড়া একটু বেশি, সাবধানে চেষ্টা করি।",
+   "rungs": [
+    "{color} {item}",
+    "{color} {item} পরাও",
+    "পুতুলের জন্য {color} {item} পরাও",
+    "সাবধানে পুতুলের জন্য {color} {item} পরাও"
+   ],
+   "slots": {
+    "color": [
+     {
+      "text": "লাল",
+      "value": "#d62839"
+     },
+     {
+      "text": "নীল",
+      "value": "#2a6fdb"
+     },
+     {
+      "text": "হলুদ",
+      "value": "#f2c230"
+     },
+     {
+      "text": "সবুজ",
+      "value": "#2e9e5b"
+     },
+     {
+      "text": "বেগুনি",
+      "value": "#8a4fd1"
+     }
+    ],
+    "item": [
+     {
+      "text": "জুতা",
+      "kind": "shoes"
+     },
+     {
+      "text": "মালা",
+      "kind": "necklace"
+     },
+     {
+      "text": "ছাতা",
+      "kind": "umbrella"
+     }
+    ]
+   },
+   "roundsToComplete": 8,
+   "startRung": 1
+  },
+  {
+   "id": "L26",
+   "title": "নদীর পাড় • পর্ব",
+   "story": "নদীর ধারে দাঁড়িয়ে নতুন জিনিস বাছি। একটা রঙিন জিনিস বাছি ও পড়া শেষ করি।",
+   "rungs": [
+    "{color} {item}",
+    "{color} {item} ও {color2} {item2}",
+    "পুতুলকে {color} {item} ও {color2} {item2} পরাও",
+    "আজ পুতুলকে {color} {item} ও {color2} {item2} পরাও"
+   ],
+   "slots": {
+    "color": [
+     {
+      "text": "লাল",
+      "value": "#d62839"
+     },
+     {
+      "text": "নীল",
+      "value": "#2a6fdb"
+     },
+     {
+      "text": "হলুদ",
+      "value": "#f2c230"
+     },
+     {
+      "text": "সবুজ",
+      "value": "#2e9e5b"
+     },
+     {
+      "text": "বেগুনি",
+      "value": "#8a4fd1"
+     }
+    ],
+    "item": [
+     {
+      "text": "চশমা",
+      "kind": "glasses"
+     },
+     {
+      "text": "বেলুন",
+      "kind": "balloon"
+     },
+     {
+      "text": "ফুল",
+      "kind": "flower"
+     }
+    ]
+   },
+   "roundsToComplete": 8,
+   "startRung": 1
+  },
+  {
+   "id": "L27",
+   "title": "আমগাছের ছায়া • পর্ব",
+   "story": "গাছের ছায়ায় একটু বিশ্রাম ও পড়া। বাক্য পড়ে ঠিক জিনিসটি পুতুলকে দিই।",
+   "rungs": [
+    "{color} {item}",
+    "{color} {item} দাও",
+    "পুতুলকে {color} {item} দাও",
+    "দয়া করে পুতুলকে {color} {item} দাও"
+   ],
+   "slots": {
+    "color": [
+     {
+      "text": "লাল",
+      "value": "#d62839"
+     },
+     {
+      "text": "নীল",
+      "value": "#2a6fdb"
+     },
+     {
+      "text": "হলুদ",
+      "value": "#f2c230"
+     },
+     {
+      "text": "সবুজ",
+      "value": "#2e9e5b"
+     },
+     {
+      "text": "বেগুনি",
+      "value": "#8a4fd1"
+     }
+    ],
+    "item": [
+     {
+      "text": "ফিতা",
+      "kind": "ribbon"
+     },
+     {
+      "text": "টুপি",
+      "kind": "hat"
+     },
+     {
+      "text": "জুতা",
+      "kind": "shoes"
+     }
+    ]
+   },
+   "roundsToComplete": 8,
+   "startRung": 1
+  },
+  {
+   "id": "L28",
+   "title": "সূর্যের আলো • পর্ব",
+   "story": "প্রভাতে রোদ দেখে পুতুলের সাজ ঠিক করি। ধীরেসুস্থে পড়ি, তারপর সাজের জিনিস বাছি।",
+   "rungs": [
+    "{color} {item}",
+    "{color} {item} পরাও",
+    "পুতুলের জন্য {color} {item} পরাও",
+    "সাবধানে পুতুলের জন্য {color} {item} পরাও"
+   ],
+   "slots": {
+    "color": [
+     {
+      "text": "লাল",
+      "value": "#d62839"
+     },
+     {
+      "text": "নীল",
+      "value": "#2a6fdb"
+     },
+     {
+      "text": "হলুদ",
+      "value": "#f2c230"
+     },
+     {
+      "text": "সবুজ",
+      "value": "#2e9e5b"
+     },
+     {
+      "text": "বেগুনি",
+      "value": "#8a4fd1"
+     }
+    ],
+    "item": [
+     {
+      "text": "জামা",
+      "kind": "dress"
+     },
+     {
+      "text": "চুড়ি",
+      "kind": "bangles"
+     },
+     {
+      "text": "চশমা",
+      "kind": "glasses"
+     }
+    ]
+   },
+   "roundsToComplete": 8,
+   "startRung": 1
+  },
+  {
+   "id": "L29",
+   "title": "বাজারের ভিড় • পর্ব",
+   "story": "বাজারে সবাই জিনিস বাছছে। সঠিক রঙ আর নাম মিলিয়ে পুতুল সাজাই।",
+   "rungs": [
+    "{color} {item}",
+    "{color} {item} ও {color2} {item2}",
+    "পুতুলকে {color} {item} ও {color2} {item2} পরাও",
+    "আজ পুতুলকে {color} {item} ও {color2} {item2} পরাও"
+   ],
+   "slots": {
+    "color": [
+     {
+      "text": "লাল",
+      "value": "#d62839"
+     },
+     {
+      "text": "নীল",
+      "value": "#2a6fdb"
+     },
+     {
+      "text": "হলুদ",
+      "value": "#f2c230"
+     },
+     {
+      "text": "সবুজ",
+      "value": "#2e9e5b"
+     },
+     {
+      "text": "বেগুনি",
+      "value": "#8a4fd1"
+     }
+    ],
+    "item": [
+     {
+      "text": "মালা",
+      "kind": "necklace"
+     },
+     {
+      "text": "ছাতা",
+      "kind": "umbrella"
+     },
+     {
+      "text": "ফিতা",
+      "kind": "ribbon"
+     }
+    ]
+   },
+   "roundsToComplete": 8,
+   "startRung": 1
+  },
+  {
+   "id": "L30",
+   "title": "মেলার আনন্দ • চূড়া",
+   "story": "মেলায় আনন্দের শেষ প্রস্তুতি নি। আজকের পড়া একটু বেশি, সাবধানে চেষ্টা করি।",
+   "rungs": [
+    "{color} {item}",
+    "{color} {item} দাও",
+    "পুতুলকে {color} {item} দাও",
+    "দয়া করে পুতুলকে {color} {item} দাও"
+   ],
+   "slots": {
+    "color": [
+     {
+      "text": "লাল",
+      "value": "#d62839"
+     },
+     {
+      "text": "নীল",
+      "value": "#2a6fdb"
+     },
+     {
+      "text": "হলুদ",
+      "value": "#f2c230"
+     },
+     {
+      "text": "সবুজ",
+      "value": "#2e9e5b"
+     },
+     {
+      "text": "বেগুনি",
+      "value": "#8a4fd1"
+     },
+     {
+      "text": "গোলাপি",
+      "value": "#ff5fa2"
+     }
+    ],
+    "item": [
+     {
+      "text": "বেলুন",
+      "kind": "balloon"
+     },
+     {
+      "text": "ফুল",
+      "kind": "flower"
+     },
+     {
+      "text": "জামা",
+      "kind": "dress"
+     }
+    ]
+   },
+   "roundsToComplete": 8,
+   "startRung": 1
+  },
+  {
+   "id": "L31",
+   "title": "হাটের পথে • পর্ব",
+   "story": "হাটের পথে সাজের জিনিসের নাম পড়ি। একটা রঙিন জিনিস বাছি ও পড়া শেষ করি।",
+   "rungs": [
+    "{color} {item}",
+    "{color} {item} পরাও",
+    "পুতুলের জন্য {color} {item} পরাও",
+    "সাবধানে পুতুলের জন্য {color} {item} পরাও"
+   ],
+   "slots": {
+    "color": [
+     {
+      "text": "লাল",
+      "value": "#d62839"
+     },
+     {
+      "text": "নীল",
+      "value": "#2a6fdb"
+     },
+     {
+      "text": "হলুদ",
+      "value": "#f2c230"
+     },
+     {
+      "text": "সবুজ",
+      "value": "#2e9e5b"
+     },
+     {
+      "text": "বেগুনি",
+      "value": "#8a4fd1"
+     },
+     {
+      "text": "গোলাপি",
+      "value": "#ff5fa2"
+     }
+    ],
+    "item": [
+     {
+      "text": "টুপি",
+      "kind": "hat"
+     },
+     {
+      "text": "জুতা",
+      "kind": "shoes"
+     },
+     {
+      "text": "মালা",
+      "kind": "necklace"
+     }
+    ]
+   },
+   "roundsToComplete": 8,
+   "startRung": 1
+  },
+  {
+   "id": "L32",
+   "title": "গ্রামের মাঠ • পর্ব",
+   "story": "মাঠ পেরিয়ে মেলা দেখতে প্রস্তুতি নি। বাক্য পড়ে ঠিক জিনিসটি পুতুলকে দিই।",
+   "rungs": [
+    "{color} {item}",
+    "{color} {item} ও {color2} {item2}",
+    "পুতুলকে {color} {item} ও {color2} {item2} পরাও",
+    "আজ পুতুলকে {color} {item} ও {color2} {item2} পরাও"
+   ],
+   "slots": {
+    "color": [
+     {
+      "text": "লাল",
+      "value": "#d62839"
+     },
+     {
+      "text": "নীল",
+      "value": "#2a6fdb"
+     },
+     {
+      "text": "হলুদ",
+      "value": "#f2c230"
+     },
+     {
+      "text": "সবুজ",
+      "value": "#2e9e5b"
+     },
+     {
+      "text": "বেগুনি",
+      "value": "#8a4fd1"
+     },
+     {
+      "text": "গোলাপি",
+      "value": "#ff5fa2"
+     }
+    ],
+    "item": [
+     {
+      "text": "চুড়ি",
+      "kind": "bangles"
+     },
+     {
+      "text": "চশমা",
+      "kind": "glasses"
+     },
+     {
+      "text": "বেলুন",
+      "kind": "balloon"
+     }
+    ]
+   },
+   "roundsToComplete": 8,
+   "startRung": 1
+  },
+  {
+   "id": "L33",
+   "title": "রঙের কারবার • পর্ব",
+   "story": "দোকানের রঙিন জিনিসগুলো চিনি। ধীরেসুস্থে পড়ি, তারপর সাজের জিনিস বাছি।",
+   "rungs": [
+    "{color} {item}",
+    "{color} {item} দাও",
+    "পুতুলকে {color} {item} দাও",
+    "দয়া করে পুতুলকে {color} {item} দাও"
+   ],
+   "slots": {
+    "color": [
+     {
+      "text": "লাল",
+      "value": "#d62839"
+     },
+     {
+      "text": "নীল",
+      "value": "#2a6fdb"
+     },
+     {
+      "text": "হলুদ",
+      "value": "#f2c230"
+     },
+     {
+      "text": "সবুজ",
+      "value": "#2e9e5b"
+     },
+     {
+      "text": "বেগুনি",
+      "value": "#8a4fd1"
+     },
+     {
+      "text": "গোলাপি",
+      "value": "#ff5fa2"
+     }
+    ],
+    "item": [
+     {
+      "text": "ছাতা",
+      "kind": "umbrella"
+     },
+     {
+      "text": "ফিতা",
+      "kind": "ribbon"
+     },
+     {
+      "text": "টুপি",
+      "kind": "hat"
+     }
+    ]
+   },
+   "roundsToComplete": 8,
+   "startRung": 1
+  },
+  {
+   "id": "L34",
+   "title": "সাজের ঘর • পর্ব",
+   "story": "পুতুলকে সুন্দর সাজানোর পালা। সঠিক রঙ আর নাম মিলিয়ে পুতুল সাজাই।",
+   "rungs": [
+    "{color} {item}",
+    "{color} {item} পরাও",
+    "পুতুলের জন্য {color} {item} পরাও",
+    "সাবধানে পুতুলের জন্য {color} {item} পরাও"
+   ],
+   "slots": {
+    "color": [
+     {
+      "text": "লাল",
+      "value": "#d62839"
+     },
+     {
+      "text": "নীল",
+      "value": "#2a6fdb"
+     },
+     {
+      "text": "হলুদ",
+      "value": "#f2c230"
+     },
+     {
+      "text": "সবুজ",
+      "value": "#2e9e5b"
+     },
+     {
+      "text": "বেগুনি",
+      "value": "#8a4fd1"
+     },
+     {
+      "text": "গোলাপি",
+      "value": "#ff5fa2"
+     }
+    ],
+    "item": [
+     {
+      "text": "ফুল",
+      "kind": "flower"
+     },
+     {
+      "text": "জামা",
+      "kind": "dress"
+     },
+     {
+      "text": "চুড়ি",
+      "kind": "bangles"
+     }
+    ]
+   },
+   "roundsToComplete": 8,
+   "startRung": 1
+  },
+  {
+   "id": "L35",
+   "title": "পাখির ডাক • পর্ব",
+   "story": "পাখির ডাকে পুতুল গল্পের পথে এগোয়। আজকের পড়া একটু বেশি, সাবধানে চেষ্টা করি।",
+   "rungs": [
+    "{color} {item}",
+    "{color} {item} ও {color2} {item2}",
+    "পুতুলকে {color} {item} ও {color2} {item2} পরাও",
+    "আজ পুতুলকে {color} {item} ও {color2} {item2} পরাও"
+   ],
+   "slots": {
+    "color": [
+     {
+      "text": "লাল",
+      "value": "#d62839"
+     },
+     {
+      "text": "নীল",
+      "value": "#2a6fdb"
+     },
+     {
+      "text": "হলুদ",
+      "value": "#f2c230"
+     },
+     {
+      "text": "সবুজ",
+      "value": "#2e9e5b"
+     },
+     {
+      "text": "বেগুনি",
+      "value": "#8a4fd1"
+     },
+     {
+      "text": "গোলাপি",
+      "value": "#ff5fa2"
+     }
+    ],
+    "item": [
+     {
+      "text": "জুতা",
+      "kind": "shoes"
+     },
+     {
+      "text": "মালা",
+      "kind": "necklace"
+     },
+     {
+      "text": "ছাতা",
+      "kind": "umbrella"
+     }
+    ]
+   },
+   "roundsToComplete": 8,
+   "startRung": 1
+  },
+  {
+   "id": "L36",
+   "title": "নদীর পাড় • পর্ব",
+   "story": "নদীর ধারে দাঁড়িয়ে নতুন জিনিস বাছি। একটা রঙিন জিনিস বাছি ও পড়া শেষ করি।",
+   "rungs": [
+    "{color} {item}",
+    "{color} {item} দাও",
+    "পুতুলকে {color} {item} দাও",
+    "দয়া করে পুতুলকে {color} {item} দাও"
+   ],
+   "slots": {
+    "color": [
+     {
+      "text": "লাল",
+      "value": "#d62839"
+     },
+     {
+      "text": "নীল",
+      "value": "#2a6fdb"
+     },
+     {
+      "text": "হলুদ",
+      "value": "#f2c230"
+     },
+     {
+      "text": "সবুজ",
+      "value": "#2e9e5b"
+     },
+     {
+      "text": "বেগুনি",
+      "value": "#8a4fd1"
+     },
+     {
+      "text": "গোলাপি",
+      "value": "#ff5fa2"
+     }
+    ],
+    "item": [
+     {
+      "text": "চশমা",
+      "kind": "glasses"
+     },
+     {
+      "text": "বেলুন",
+      "kind": "balloon"
+     },
+     {
+      "text": "ফুল",
+      "kind": "flower"
+     }
+    ]
+   },
+   "roundsToComplete": 8,
+   "startRung": 1
+  },
+  {
+   "id": "L37",
+   "title": "আমগাছের ছায়া • পর্ব",
+   "story": "গাছের ছায়ায় একটু বিশ্রাম ও পড়া। বাক্য পড়ে ঠিক জিনিসটি পুতুলকে দিই।",
+   "rungs": [
+    "{color} {item}",
+    "{color} {item} পরাও",
+    "পুতুলের জন্য {color} {item} পরাও",
+    "সাবধানে পুতুলের জন্য {color} {item} পরাও"
+   ],
+   "slots": {
+    "color": [
+     {
+      "text": "লাল",
+      "value": "#d62839"
+     },
+     {
+      "text": "নীল",
+      "value": "#2a6fdb"
+     },
+     {
+      "text": "হলুদ",
+      "value": "#f2c230"
+     },
+     {
+      "text": "সবুজ",
+      "value": "#2e9e5b"
+     },
+     {
+      "text": "বেগুনি",
+      "value": "#8a4fd1"
+     },
+     {
+      "text": "গোলাপি",
+      "value": "#ff5fa2"
+     }
+    ],
+    "item": [
+     {
+      "text": "ফিতা",
+      "kind": "ribbon"
+     },
+     {
+      "text": "টুপি",
+      "kind": "hat"
+     },
+     {
+      "text": "জুতা",
+      "kind": "shoes"
+     }
+    ]
+   },
+   "roundsToComplete": 8,
+   "startRung": 1
+  },
+  {
+   "id": "L38",
+   "title": "সূর্যের আলো • পর্ব",
+   "story": "প্রভাতে রোদ দেখে পুতুলের সাজ ঠিক করি। ধীরেসুস্থে পড়ি, তারপর সাজের জিনিস বাছি।",
+   "rungs": [
+    "{color} {item}",
+    "{color} {item} ও {color2} {item2}",
+    "পুতুলকে {color} {item} ও {color2} {item2} পরাও",
+    "আজ পুতুলকে {color} {item} ও {color2} {item2} পরাও"
+   ],
+   "slots": {
+    "color": [
+     {
+      "text": "লাল",
+      "value": "#d62839"
+     },
+     {
+      "text": "নীল",
+      "value": "#2a6fdb"
+     },
+     {
+      "text": "হলুদ",
+      "value": "#f2c230"
+     },
+     {
+      "text": "সবুজ",
+      "value": "#2e9e5b"
+     },
+     {
+      "text": "বেগুনি",
+      "value": "#8a4fd1"
+     },
+     {
+      "text": "গোলাপি",
+      "value": "#ff5fa2"
+     }
+    ],
+    "item": [
+     {
+      "text": "জামা",
+      "kind": "dress"
+     },
+     {
+      "text": "চুড়ি",
+      "kind": "bangles"
+     },
+     {
+      "text": "চশমা",
+      "kind": "glasses"
+     }
+    ]
+   },
+   "roundsToComplete": 8,
+   "startRung": 1
+  },
+  {
+   "id": "L39",
+   "title": "বাজারের ভিড় • পর্ব",
+   "story": "বাজারে সবাই জিনিস বাছছে। সঠিক রঙ আর নাম মিলিয়ে পুতুল সাজাই।",
+   "rungs": [
+    "{color} {item}",
+    "{color} {item} দাও",
+    "পুতুলকে {color} {item} দাও",
+    "দয়া করে পুতুলকে {color} {item} দাও"
+   ],
+   "slots": {
+    "color": [
+     {
+      "text": "লাল",
+      "value": "#d62839"
+     },
+     {
+      "text": "নীল",
+      "value": "#2a6fdb"
+     },
+     {
+      "text": "হলুদ",
+      "value": "#f2c230"
+     },
+     {
+      "text": "সবুজ",
+      "value": "#2e9e5b"
+     },
+     {
+      "text": "বেগুনি",
+      "value": "#8a4fd1"
+     },
+     {
+      "text": "গোলাপি",
+      "value": "#ff5fa2"
+     }
+    ],
+    "item": [
+     {
+      "text": "মালা",
+      "kind": "necklace"
+     },
+     {
+      "text": "ছাতা",
+      "kind": "umbrella"
+     },
+     {
+      "text": "ফিতা",
+      "kind": "ribbon"
+     }
+    ]
+   },
+   "roundsToComplete": 8,
+   "startRung": 1
+  },
+  {
+   "id": "L40",
+   "title": "মেলার আনন্দ • চূড়া",
+   "story": "মেলায় আনন্দের শেষ প্রস্তুতি নি। আজকের পড়া একটু বেশি, সাবধানে চেষ্টা করি।",
+   "rungs": [
+    "{color} {item}",
+    "{color} {item} পরাও",
+    "পুতুলের জন্য {color} {item} পরাও",
+    "সাবধানে পুতুলের জন্য {color} {item} পরাও"
+   ],
+   "slots": {
+    "color": [
+     {
+      "text": "লাল",
+      "value": "#d62839"
+     },
+     {
+      "text": "নীল",
+      "value": "#2a6fdb"
+     },
+     {
+      "text": "হলুদ",
+      "value": "#f2c230"
+     },
+     {
+      "text": "সবুজ",
+      "value": "#2e9e5b"
+     },
+     {
+      "text": "বেগুনি",
+      "value": "#8a4fd1"
+     },
+     {
+      "text": "গোলাপি",
+      "value": "#ff5fa2"
+     }
+    ],
+    "item": [
+     {
+      "text": "বেলুন",
+      "kind": "balloon"
+     },
+     {
+      "text": "ফুল",
+      "kind": "flower"
+     },
+     {
+      "text": "জামা",
+      "kind": "dress"
+     }
+    ]
+   },
+   "roundsToComplete": 8,
+   "startRung": 2
+  },
+  {
+   "id": "L41",
+   "title": "হাটের পথে • পর্ব",
+   "story": "হাটের পথে সাজের জিনিসের নাম পড়ি। একটা রঙিন জিনিস বাছি ও পড়া শেষ করি।",
+   "rungs": [
+    "{color} {item}",
+    "{color} {item} ও {color2} {item2}",
+    "পুতুলকে {color} {item} ও {color2} {item2} পরাও",
+    "আজ পুতুলকে {color} {item} ও {color2} {item2} পরাও"
+   ],
+   "slots": {
+    "color": [
+     {
+      "text": "লাল",
+      "value": "#d62839"
+     },
+     {
+      "text": "নীল",
+      "value": "#2a6fdb"
+     },
+     {
+      "text": "হলুদ",
+      "value": "#f2c230"
+     },
+     {
+      "text": "সবুজ",
+      "value": "#2e9e5b"
+     },
+     {
+      "text": "বেগুনি",
+      "value": "#8a4fd1"
+     },
+     {
+      "text": "গোলাপি",
+      "value": "#ff5fa2"
+     }
+    ],
+    "item": [
+     {
+      "text": "টুপি",
+      "kind": "hat"
+     },
+     {
+      "text": "জুতা",
+      "kind": "shoes"
+     },
+     {
+      "text": "মালা",
+      "kind": "necklace"
+     }
+    ]
+   },
+   "roundsToComplete": 8,
+   "startRung": 2
+  },
+  {
+   "id": "L42",
+   "title": "গ্রামের মাঠ • পর্ব",
+   "story": "মাঠ পেরিয়ে মেলা দেখতে প্রস্তুতি নি। বাক্য পড়ে ঠিক জিনিসটি পুতুলকে দিই।",
+   "rungs": [
+    "{color} {item}",
+    "{color} {item} দাও",
+    "পুতুলকে {color} {item} দাও",
+    "দয়া করে পুতুলকে {color} {item} দাও"
+   ],
+   "slots": {
+    "color": [
+     {
+      "text": "লাল",
+      "value": "#d62839"
+     },
+     {
+      "text": "নীল",
+      "value": "#2a6fdb"
+     },
+     {
+      "text": "হলুদ",
+      "value": "#f2c230"
+     },
+     {
+      "text": "সবুজ",
+      "value": "#2e9e5b"
+     },
+     {
+      "text": "বেগুনি",
+      "value": "#8a4fd1"
+     },
+     {
+      "text": "গোলাপি",
+      "value": "#ff5fa2"
+     }
+    ],
+    "item": [
+     {
+      "text": "চুড়ি",
+      "kind": "bangles"
+     },
+     {
+      "text": "চশমা",
+      "kind": "glasses"
+     },
+     {
+      "text": "বেলুন",
+      "kind": "balloon"
+     }
+    ]
+   },
+   "roundsToComplete": 8,
+   "startRung": 2
+  },
+  {
+   "id": "L43",
+   "title": "রঙের কারবার • পর্ব",
+   "story": "দোকানের রঙিন জিনিসগুলো চিনি। ধীরেসুস্থে পড়ি, তারপর সাজের জিনিস বাছি।",
+   "rungs": [
+    "{color} {item}",
+    "{color} {item} পরাও",
+    "পুতুলের জন্য {color} {item} পরাও",
+    "সাবধানে পুতুলের জন্য {color} {item} পরাও"
+   ],
+   "slots": {
+    "color": [
+     {
+      "text": "লাল",
+      "value": "#d62839"
+     },
+     {
+      "text": "নীল",
+      "value": "#2a6fdb"
+     },
+     {
+      "text": "হলুদ",
+      "value": "#f2c230"
+     },
+     {
+      "text": "সবুজ",
+      "value": "#2e9e5b"
+     },
+     {
+      "text": "বেগুনি",
+      "value": "#8a4fd1"
+     },
+     {
+      "text": "গোলাপি",
+      "value": "#ff5fa2"
+     }
+    ],
+    "item": [
+     {
+      "text": "ছাতা",
+      "kind": "umbrella"
+     },
+     {
+      "text": "ফিতা",
+      "kind": "ribbon"
+     },
+     {
+      "text": "টুপি",
+      "kind": "hat"
+     }
+    ]
+   },
+   "roundsToComplete": 8,
+   "startRung": 2
+  },
+  {
+   "id": "L44",
+   "title": "সাজের ঘর • পর্ব",
+   "story": "পুতুলকে সুন্দর সাজানোর পালা। সঠিক রঙ আর নাম মিলিয়ে পুতুল সাজাই।",
+   "rungs": [
+    "{color} {item}",
+    "{color} {item} ও {color2} {item2}",
+    "পুতুলকে {color} {item} ও {color2} {item2} পরাও",
+    "আজ পুতুলকে {color} {item} ও {color2} {item2} পরাও"
+   ],
+   "slots": {
+    "color": [
+     {
+      "text": "লাল",
+      "value": "#d62839"
+     },
+     {
+      "text": "নীল",
+      "value": "#2a6fdb"
+     },
+     {
+      "text": "হলুদ",
+      "value": "#f2c230"
+     },
+     {
+      "text": "সবুজ",
+      "value": "#2e9e5b"
+     },
+     {
+      "text": "বেগুনি",
+      "value": "#8a4fd1"
+     },
+     {
+      "text": "গোলাপি",
+      "value": "#ff5fa2"
+     }
+    ],
+    "item": [
+     {
+      "text": "ফুল",
+      "kind": "flower"
+     },
+     {
+      "text": "জামা",
+      "kind": "dress"
+     },
+     {
+      "text": "চুড়ি",
+      "kind": "bangles"
+     }
+    ]
+   },
+   "roundsToComplete": 8,
+   "startRung": 2
+  },
+  {
+   "id": "L45",
+   "title": "পাখির ডাক • পর্ব",
+   "story": "পাখির ডাকে পুতুল গল্পের পথে এগোয়। আজকের পড়া একটু বেশি, সাবধানে চেষ্টা করি।",
+   "rungs": [
+    "{color} {item}",
+    "{color} {item} দাও",
+    "পুতুলকে {color} {item} দাও",
+    "দয়া করে পুতুলকে {color} {item} দাও"
+   ],
+   "slots": {
+    "color": [
+     {
+      "text": "লাল",
+      "value": "#d62839"
+     },
+     {
+      "text": "নীল",
+      "value": "#2a6fdb"
+     },
+     {
+      "text": "হলুদ",
+      "value": "#f2c230"
+     },
+     {
+      "text": "সবুজ",
+      "value": "#2e9e5b"
+     },
+     {
+      "text": "বেগুনি",
+      "value": "#8a4fd1"
+     },
+     {
+      "text": "গোলাপি",
+      "value": "#ff5fa2"
+     }
+    ],
+    "item": [
+     {
+      "text": "জুতা",
+      "kind": "shoes"
+     },
+     {
+      "text": "মালা",
+      "kind": "necklace"
+     },
+     {
+      "text": "ছাতা",
+      "kind": "umbrella"
+     }
+    ]
+   },
+   "roundsToComplete": 8,
+   "startRung": 2
+  },
+  {
+   "id": "L46",
+   "title": "নদীর পাড় • পর্ব",
+   "story": "নদীর ধারে দাঁড়িয়ে নতুন জিনিস বাছি। একটা রঙিন জিনিস বাছি ও পড়া শেষ করি।",
+   "rungs": [
+    "{color} {item}",
+    "{color} {item} পরাও",
+    "পুতুলের জন্য {color} {item} পরাও",
+    "সাবধানে পুতুলের জন্য {color} {item} পরাও"
+   ],
+   "slots": {
+    "color": [
+     {
+      "text": "লাল",
+      "value": "#d62839"
+     },
+     {
+      "text": "নীল",
+      "value": "#2a6fdb"
+     },
+     {
+      "text": "হলুদ",
+      "value": "#f2c230"
+     },
+     {
+      "text": "সবুজ",
+      "value": "#2e9e5b"
+     },
+     {
+      "text": "বেগুনি",
+      "value": "#8a4fd1"
+     },
+     {
+      "text": "গোলাপি",
+      "value": "#ff5fa2"
+     }
+    ],
+    "item": [
+     {
+      "text": "চশমা",
+      "kind": "glasses"
+     },
+     {
+      "text": "বেলুন",
+      "kind": "balloon"
+     },
+     {
+      "text": "ফুল",
+      "kind": "flower"
+     }
+    ]
+   },
+   "roundsToComplete": 8,
+   "startRung": 2
+  },
+  {
+   "id": "L47",
+   "title": "আমগাছের ছায়া • পর্ব",
+   "story": "গাছের ছায়ায় একটু বিশ্রাম ও পড়া। বাক্য পড়ে ঠিক জিনিসটি পুতুলকে দিই।",
+   "rungs": [
+    "{color} {item}",
+    "{color} {item} ও {color2} {item2}",
+    "পুতুলকে {color} {item} ও {color2} {item2} পরাও",
+    "আজ পুতুলকে {color} {item} ও {color2} {item2} পরাও"
+   ],
+   "slots": {
+    "color": [
+     {
+      "text": "লাল",
+      "value": "#d62839"
+     },
+     {
+      "text": "নীল",
+      "value": "#2a6fdb"
+     },
+     {
+      "text": "হলুদ",
+      "value": "#f2c230"
+     },
+     {
+      "text": "সবুজ",
+      "value": "#2e9e5b"
+     },
+     {
+      "text": "বেগুনি",
+      "value": "#8a4fd1"
+     },
+     {
+      "text": "গোলাপি",
+      "value": "#ff5fa2"
+     }
+    ],
+    "item": [
+     {
+      "text": "ফিতা",
+      "kind": "ribbon"
+     },
+     {
+      "text": "টুপি",
+      "kind": "hat"
+     },
+     {
+      "text": "জুতা",
+      "kind": "shoes"
+     }
+    ]
+   },
+   "roundsToComplete": 8,
+   "startRung": 2
+  },
+  {
+   "id": "L48",
+   "title": "সূর্যের আলো • পর্ব",
+   "story": "প্রভাতে রোদ দেখে পুতুলের সাজ ঠিক করি। ধীরেসুস্থে পড়ি, তারপর সাজের জিনিস বাছি।",
+   "rungs": [
+    "{color} {item}",
+    "{color} {item} দাও",
+    "পুতুলকে {color} {item} দাও",
+    "দয়া করে পুতুলকে {color} {item} দাও"
+   ],
+   "slots": {
+    "color": [
+     {
+      "text": "লাল",
+      "value": "#d62839"
+     },
+     {
+      "text": "নীল",
+      "value": "#2a6fdb"
+     },
+     {
+      "text": "হলুদ",
+      "value": "#f2c230"
+     },
+     {
+      "text": "সবুজ",
+      "value": "#2e9e5b"
+     },
+     {
+      "text": "বেগুনি",
+      "value": "#8a4fd1"
+     },
+     {
+      "text": "গোলাপি",
+      "value": "#ff5fa2"
+     }
+    ],
+    "item": [
+     {
+      "text": "জামা",
+      "kind": "dress"
+     },
+     {
+      "text": "চুড়ি",
+      "kind": "bangles"
+     },
+     {
+      "text": "চশমা",
+      "kind": "glasses"
+     }
+    ]
+   },
+   "roundsToComplete": 8,
+   "startRung": 2
+  },
+  {
+   "id": "L49",
+   "title": "বাজারের ভিড় • পর্ব",
+   "story": "বাজারে সবাই জিনিস বাছছে। সঠিক রঙ আর নাম মিলিয়ে পুতুল সাজাই।",
+   "rungs": [
+    "{color} {item}",
+    "{color} {item} পরাও",
+    "পুতুলের জন্য {color} {item} পরাও",
+    "সাবধানে পুতুলের জন্য {color} {item} পরাও"
+   ],
+   "slots": {
+    "color": [
+     {
+      "text": "লাল",
+      "value": "#d62839"
+     },
+     {
+      "text": "নীল",
+      "value": "#2a6fdb"
+     },
+     {
+      "text": "হলুদ",
+      "value": "#f2c230"
+     },
+     {
+      "text": "সবুজ",
+      "value": "#2e9e5b"
+     },
+     {
+      "text": "বেগুনি",
+      "value": "#8a4fd1"
+     },
+     {
+      "text": "গোলাপি",
+      "value": "#ff5fa2"
+     }
+    ],
+    "item": [
+     {
+      "text": "মালা",
+      "kind": "necklace"
+     },
+     {
+      "text": "ছাতা",
+      "kind": "umbrella"
+     },
+     {
+      "text": "ফিতা",
+      "kind": "ribbon"
+     }
+    ]
+   },
+   "roundsToComplete": 8,
+   "startRung": 2
+  },
+  {
+   "id": "L50",
+   "title": "মেলার আনন্দ • চূড়া",
+   "story": "মেলায় আনন্দের শেষ প্রস্তুতি নি। আজকের পড়া একটু বেশি, সাবধানে চেষ্টা করি।",
+   "rungs": [
+    "{color} {item}",
+    "{color} {item} ও {color2} {item2}",
+    "পুতুলকে {color} {item} ও {color2} {item2} পরাও",
+    "আজ পুতুলকে {color} {item} ও {color2} {item2} পরাও"
+   ],
+   "slots": {
+    "color": [
+     {
+      "text": "লাল",
+      "value": "#d62839"
+     },
+     {
+      "text": "নীল",
+      "value": "#2a6fdb"
+     },
+     {
+      "text": "হলুদ",
+      "value": "#f2c230"
+     },
+     {
+      "text": "সবুজ",
+      "value": "#2e9e5b"
+     },
+     {
+      "text": "বেগুনি",
+      "value": "#8a4fd1"
+     },
+     {
+      "text": "গোলাপি",
+      "value": "#ff5fa2"
+     }
+    ],
+    "item": [
+     {
+      "text": "বেলুন",
+      "kind": "balloon"
+     },
+     {
+      "text": "ফুল",
+      "kind": "flower"
+     },
+     {
+      "text": "জামা",
+      "kind": "dress"
+     }
+    ]
+   },
+   "roundsToComplete": 8,
+   "startRung": 2
+  },
+  {
+   "id": "L51",
+   "title": "হাটের পথে • পর্ব",
+   "story": "হাটের পথে সাজের জিনিসের নাম পড়ি। একটা রঙিন জিনিস বাছি ও পড়া শেষ করি।",
+   "rungs": [
+    "{color} {item}",
+    "{color} {item} দাও",
+    "পুতুলকে {color} {item} দাও",
+    "দয়া করে পুতুলকে {color} {item} দাও"
+   ],
+   "slots": {
+    "color": [
+     {
+      "text": "লাল",
+      "value": "#d62839"
+     },
+     {
+      "text": "নীল",
+      "value": "#2a6fdb"
+     },
+     {
+      "text": "হলুদ",
+      "value": "#f2c230"
+     },
+     {
+      "text": "সবুজ",
+      "value": "#2e9e5b"
+     },
+     {
+      "text": "বেগুনি",
+      "value": "#8a4fd1"
+     },
+     {
+      "text": "গোলাপি",
+      "value": "#ff5fa2"
+     }
+    ],
+    "item": [
+     {
+      "text": "টুপি",
+      "kind": "hat"
+     },
+     {
+      "text": "জুতা",
+      "kind": "shoes"
+     },
+     {
+      "text": "মালা",
+      "kind": "necklace"
+     }
+    ]
+   },
+   "roundsToComplete": 8,
+   "startRung": 2
+  },
+  {
+   "id": "L52",
+   "title": "গ্রামের মাঠ • পর্ব",
+   "story": "মাঠ পেরিয়ে মেলা দেখতে প্রস্তুতি নি। বাক্য পড়ে ঠিক জিনিসটি পুতুলকে দিই।",
+   "rungs": [
+    "{color} {item}",
+    "{color} {item} পরাও",
+    "পুতুলের জন্য {color} {item} পরাও",
+    "সাবধানে পুতুলের জন্য {color} {item} পরাও"
+   ],
+   "slots": {
+    "color": [
+     {
+      "text": "লাল",
+      "value": "#d62839"
+     },
+     {
+      "text": "নীল",
+      "value": "#2a6fdb"
+     },
+     {
+      "text": "হলুদ",
+      "value": "#f2c230"
+     },
+     {
+      "text": "সবুজ",
+      "value": "#2e9e5b"
+     },
+     {
+      "text": "বেগুনি",
+      "value": "#8a4fd1"
+     },
+     {
+      "text": "গোলাপি",
+      "value": "#ff5fa2"
+     }
+    ],
+    "item": [
+     {
+      "text": "চুড়ি",
+      "kind": "bangles"
+     },
+     {
+      "text": "চশমা",
+      "kind": "glasses"
+     },
+     {
+      "text": "বেলুন",
+      "kind": "balloon"
+     }
+    ]
+   },
+   "roundsToComplete": 8,
+   "startRung": 2
+  },
+  {
+   "id": "L53",
+   "title": "রঙের কারবার • পর্ব",
+   "story": "দোকানের রঙিন জিনিসগুলো চিনি। ধীরেসুস্থে পড়ি, তারপর সাজের জিনিস বাছি।",
+   "rungs": [
+    "{color} {item}",
+    "{color} {item} ও {color2} {item2}",
+    "পুতুলকে {color} {item} ও {color2} {item2} পরাও",
+    "আজ পুতুলকে {color} {item} ও {color2} {item2} পরাও"
+   ],
+   "slots": {
+    "color": [
+     {
+      "text": "লাল",
+      "value": "#d62839"
+     },
+     {
+      "text": "নীল",
+      "value": "#2a6fdb"
+     },
+     {
+      "text": "হলুদ",
+      "value": "#f2c230"
+     },
+     {
+      "text": "সবুজ",
+      "value": "#2e9e5b"
+     },
+     {
+      "text": "বেগুনি",
+      "value": "#8a4fd1"
+     },
+     {
+      "text": "গোলাপি",
+      "value": "#ff5fa2"
+     }
+    ],
+    "item": [
+     {
+      "text": "ছাতা",
+      "kind": "umbrella"
+     },
+     {
+      "text": "ফিতা",
+      "kind": "ribbon"
+     },
+     {
+      "text": "টুপি",
+      "kind": "hat"
+     }
+    ]
+   },
+   "roundsToComplete": 8,
+   "startRung": 2
+  },
+  {
+   "id": "L54",
+   "title": "সাজের ঘর • পর্ব",
+   "story": "পুতুলকে সুন্দর সাজানোর পালা। সঠিক রঙ আর নাম মিলিয়ে পুতুল সাজাই।",
+   "rungs": [
+    "{color} {item}",
+    "{color} {item} দাও",
+    "পুতুলকে {color} {item} দাও",
+    "দয়া করে পুতুলকে {color} {item} দাও"
+   ],
+   "slots": {
+    "color": [
+     {
+      "text": "লাল",
+      "value": "#d62839"
+     },
+     {
+      "text": "নীল",
+      "value": "#2a6fdb"
+     },
+     {
+      "text": "হলুদ",
+      "value": "#f2c230"
+     },
+     {
+      "text": "সবুজ",
+      "value": "#2e9e5b"
+     },
+     {
+      "text": "বেগুনি",
+      "value": "#8a4fd1"
+     },
+     {
+      "text": "গোলাপি",
+      "value": "#ff5fa2"
+     }
+    ],
+    "item": [
+     {
+      "text": "ফুল",
+      "kind": "flower"
+     },
+     {
+      "text": "জামা",
+      "kind": "dress"
+     },
+     {
+      "text": "চুড়ি",
+      "kind": "bangles"
+     }
+    ]
+   },
+   "roundsToComplete": 8,
+   "startRung": 2
+  },
+  {
+   "id": "L55",
+   "title": "পাখির ডাক • পর্ব",
+   "story": "পাখির ডাকে পুতুল গল্পের পথে এগোয়। আজকের পড়া একটু বেশি, সাবধানে চেষ্টা করি।",
+   "rungs": [
+    "{color} {item}",
+    "{color} {item} পরাও",
+    "পুতুলের জন্য {color} {item} পরাও",
+    "সাবধানে পুতুলের জন্য {color} {item} পরাও"
+   ],
+   "slots": {
+    "color": [
+     {
+      "text": "লাল",
+      "value": "#d62839"
+     },
+     {
+      "text": "নীল",
+      "value": "#2a6fdb"
+     },
+     {
+      "text": "হলুদ",
+      "value": "#f2c230"
+     },
+     {
+      "text": "সবুজ",
+      "value": "#2e9e5b"
+     },
+     {
+      "text": "বেগুনি",
+      "value": "#8a4fd1"
+     },
+     {
+      "text": "গোলাপি",
+      "value": "#ff5fa2"
+     }
+    ],
+    "item": [
+     {
+      "text": "জুতা",
+      "kind": "shoes"
+     },
+     {
+      "text": "মালা",
+      "kind": "necklace"
+     },
+     {
+      "text": "ছাতা",
+      "kind": "umbrella"
+     },
+     {
+      "text": "ফিতা",
+      "kind": "ribbon"
+     }
+    ]
+   },
+   "roundsToComplete": 8,
+   "startRung": 2
+  },
+  {
+   "id": "L56",
+   "title": "নদীর পাড় • পর্ব",
+   "story": "নদীর ধারে দাঁড়িয়ে নতুন জিনিস বাছি। একটা রঙিন জিনিস বাছি ও পড়া শেষ করি।",
+   "rungs": [
+    "{color} {item}",
+    "{color} {item} ও {color2} {item2}",
+    "পুতুলকে {color} {item} ও {color2} {item2} পরাও",
+    "আজ পুতুলকে {color} {item} ও {color2} {item2} পরাও"
+   ],
+   "slots": {
+    "color": [
+     {
+      "text": "লাল",
+      "value": "#d62839"
+     },
+     {
+      "text": "নীল",
+      "value": "#2a6fdb"
+     },
+     {
+      "text": "হলুদ",
+      "value": "#f2c230"
+     },
+     {
+      "text": "সবুজ",
+      "value": "#2e9e5b"
+     },
+     {
+      "text": "বেগুনি",
+      "value": "#8a4fd1"
+     },
+     {
+      "text": "গোলাপি",
+      "value": "#ff5fa2"
+     }
+    ],
+    "item": [
+     {
+      "text": "চশমা",
+      "kind": "glasses"
+     },
+     {
+      "text": "বেলুন",
+      "kind": "balloon"
+     },
+     {
+      "text": "ফুল",
+      "kind": "flower"
+     },
+     {
+      "text": "জামা",
+      "kind": "dress"
+     }
+    ]
+   },
+   "roundsToComplete": 8,
+   "startRung": 2
+  },
+  {
+   "id": "L57",
+   "title": "আমগাছের ছায়া • পর্ব",
+   "story": "গাছের ছায়ায় একটু বিশ্রাম ও পড়া। বাক্য পড়ে ঠিক জিনিসটি পুতুলকে দিই।",
+   "rungs": [
+    "{color} {item}",
+    "{color} {item} দাও",
+    "পুতুলকে {color} {item} দাও",
+    "দয়া করে পুতুলকে {color} {item} দাও"
+   ],
+   "slots": {
+    "color": [
+     {
+      "text": "লাল",
+      "value": "#d62839"
+     },
+     {
+      "text": "নীল",
+      "value": "#2a6fdb"
+     },
+     {
+      "text": "হলুদ",
+      "value": "#f2c230"
+     },
+     {
+      "text": "সবুজ",
+      "value": "#2e9e5b"
+     },
+     {
+      "text": "বেগুনি",
+      "value": "#8a4fd1"
+     },
+     {
+      "text": "গোলাপি",
+      "value": "#ff5fa2"
+     }
+    ],
+    "item": [
+     {
+      "text": "ফিতা",
+      "kind": "ribbon"
+     },
+     {
+      "text": "টুপি",
+      "kind": "hat"
+     },
+     {
+      "text": "জুতা",
+      "kind": "shoes"
+     },
+     {
+      "text": "মালা",
+      "kind": "necklace"
+     }
+    ]
+   },
+   "roundsToComplete": 8,
+   "startRung": 2
+  },
+  {
+   "id": "L58",
+   "title": "সূর্যের আলো • পর্ব",
+   "story": "প্রভাতে রোদ দেখে পুতুলের সাজ ঠিক করি। ধীরেসুস্থে পড়ি, তারপর সাজের জিনিস বাছি।",
+   "rungs": [
+    "{color} {item}",
+    "{color} {item} পরাও",
+    "পুতুলের জন্য {color} {item} পরাও",
+    "সাবধানে পুতুলের জন্য {color} {item} পরাও"
+   ],
+   "slots": {
+    "color": [
+     {
+      "text": "লাল",
+      "value": "#d62839"
+     },
+     {
+      "text": "নীল",
+      "value": "#2a6fdb"
+     },
+     {
+      "text": "হলুদ",
+      "value": "#f2c230"
+     },
+     {
+      "text": "সবুজ",
+      "value": "#2e9e5b"
+     },
+     {
+      "text": "বেগুনি",
+      "value": "#8a4fd1"
+     },
+     {
+      "text": "গোলাপি",
+      "value": "#ff5fa2"
+     }
+    ],
+    "item": [
+     {
+      "text": "জামা",
+      "kind": "dress"
+     },
+     {
+      "text": "চুড়ি",
+      "kind": "bangles"
+     },
+     {
+      "text": "চশমা",
+      "kind": "glasses"
+     },
+     {
+      "text": "বেলুন",
+      "kind": "balloon"
+     }
+    ]
+   },
+   "roundsToComplete": 8,
+   "startRung": 2
+  },
+  {
+   "id": "L59",
+   "title": "বাজারের ভিড় • পর্ব",
+   "story": "বাজারে সবাই জিনিস বাছছে। সঠিক রঙ আর নাম মিলিয়ে পুতুল সাজাই।",
+   "rungs": [
+    "{color} {item}",
+    "{color} {item} ও {color2} {item2}",
+    "পুতুলকে {color} {item} ও {color2} {item2} পরাও",
+    "আজ পুতুলকে {color} {item} ও {color2} {item2} পরাও"
+   ],
+   "slots": {
+    "color": [
+     {
+      "text": "লাল",
+      "value": "#d62839"
+     },
+     {
+      "text": "নীল",
+      "value": "#2a6fdb"
+     },
+     {
+      "text": "হলুদ",
+      "value": "#f2c230"
+     },
+     {
+      "text": "সবুজ",
+      "value": "#2e9e5b"
+     },
+     {
+      "text": "বেগুনি",
+      "value": "#8a4fd1"
+     },
+     {
+      "text": "গোলাপি",
+      "value": "#ff5fa2"
+     }
+    ],
+    "item": [
+     {
+      "text": "মালা",
+      "kind": "necklace"
+     },
+     {
+      "text": "ছাতা",
+      "kind": "umbrella"
+     },
+     {
+      "text": "ফিতা",
+      "kind": "ribbon"
+     },
+     {
+      "text": "টুপি",
+      "kind": "hat"
+     }
+    ]
+   },
+   "roundsToComplete": 8,
+   "startRung": 2
+  },
+  {
+   "id": "L60",
+   "title": "মেলার আনন্দ • চূড়া",
+   "story": "মেলায় আনন্দের শেষ প্রস্তুতি নি। আজকের পড়া একটু বেশি, সাবধানে চেষ্টা করি।",
+   "rungs": [
+    "{color} {item}",
+    "{color} {item} দাও",
+    "পুতুলকে {color} {item} দাও",
+    "দয়া করে পুতুলকে {color} {item} দাও"
+   ],
+   "slots": {
+    "color": [
+     {
+      "text": "লাল",
+      "value": "#d62839"
+     },
+     {
+      "text": "নীল",
+      "value": "#2a6fdb"
+     },
+     {
+      "text": "হলুদ",
+      "value": "#f2c230"
+     },
+     {
+      "text": "সবুজ",
+      "value": "#2e9e5b"
+     },
+     {
+      "text": "বেগুনি",
+      "value": "#8a4fd1"
+     },
+     {
+      "text": "গোলাপি",
+      "value": "#ff5fa2"
+     }
+    ],
+    "item": [
+     {
+      "text": "বেলুন",
+      "kind": "balloon"
+     },
+     {
+      "text": "ফুল",
+      "kind": "flower"
+     },
+     {
+      "text": "জামা",
+      "kind": "dress"
+     },
+     {
+      "text": "চুড়ি",
+      "kind": "bangles"
+     }
+    ]
+   },
+   "roundsToComplete": 8,
+   "startRung": 2
+  },
+  {
+   "id": "L61",
+   "title": "হাটের পথে • পর্ব",
+   "story": "হাটের পথে সাজের জিনিসের নাম পড়ি। একটা রঙিন জিনিস বাছি ও পড়া শেষ করি।",
+   "rungs": [
+    "{color} {item}",
+    "{color} {item} পরাও",
+    "পুতুলের জন্য {color} {item} পরাও",
+    "সাবধানে পুতুলের জন্য {color} {item} পরাও"
+   ],
+   "slots": {
+    "color": [
+     {
+      "text": "লাল",
+      "value": "#d62839"
+     },
+     {
+      "text": "নীল",
+      "value": "#2a6fdb"
+     },
+     {
+      "text": "হলুদ",
+      "value": "#f2c230"
+     },
+     {
+      "text": "সবুজ",
+      "value": "#2e9e5b"
+     },
+     {
+      "text": "বেগুনি",
+      "value": "#8a4fd1"
+     },
+     {
+      "text": "গোলাপি",
+      "value": "#ff5fa2"
+     }
+    ],
+    "item": [
+     {
+      "text": "টুপি",
+      "kind": "hat"
+     },
+     {
+      "text": "জুতা",
+      "kind": "shoes"
+     },
+     {
+      "text": "মালা",
+      "kind": "necklace"
+     },
+     {
+      "text": "ছাতা",
+      "kind": "umbrella"
+     }
+    ]
+   },
+   "roundsToComplete": 8,
+   "startRung": 2
+  },
+  {
+   "id": "L62",
+   "title": "গ্রামের মাঠ • পর্ব",
+   "story": "মাঠ পেরিয়ে মেলা দেখতে প্রস্তুতি নি। বাক্য পড়ে ঠিক জিনিসটি পুতুলকে দিই।",
+   "rungs": [
+    "{color} {item}",
+    "{color} {item} ও {color2} {item2}",
+    "পুতুলকে {color} {item} ও {color2} {item2} পরাও",
+    "আজ পুতুলকে {color} {item} ও {color2} {item2} পরাও"
+   ],
+   "slots": {
+    "color": [
+     {
+      "text": "লাল",
+      "value": "#d62839"
+     },
+     {
+      "text": "নীল",
+      "value": "#2a6fdb"
+     },
+     {
+      "text": "হলুদ",
+      "value": "#f2c230"
+     },
+     {
+      "text": "সবুজ",
+      "value": "#2e9e5b"
+     },
+     {
+      "text": "বেগুনি",
+      "value": "#8a4fd1"
+     },
+     {
+      "text": "গোলাপি",
+      "value": "#ff5fa2"
+     }
+    ],
+    "item": [
+     {
+      "text": "চুড়ি",
+      "kind": "bangles"
+     },
+     {
+      "text": "চশমা",
+      "kind": "glasses"
+     },
+     {
+      "text": "বেলুন",
+      "kind": "balloon"
+     },
+     {
+      "text": "ফুল",
+      "kind": "flower"
+     }
+    ]
+   },
+   "roundsToComplete": 8,
+   "startRung": 2
+  },
+  {
+   "id": "L63",
+   "title": "রঙের কারবার • পর্ব",
+   "story": "দোকানের রঙিন জিনিসগুলো চিনি। ধীরেসুস্থে পড়ি, তারপর সাজের জিনিস বাছি।",
+   "rungs": [
+    "{color} {item}",
+    "{color} {item} দাও",
+    "পুতুলকে {color} {item} দাও",
+    "দয়া করে পুতুলকে {color} {item} দাও"
+   ],
+   "slots": {
+    "color": [
+     {
+      "text": "লাল",
+      "value": "#d62839"
+     },
+     {
+      "text": "নীল",
+      "value": "#2a6fdb"
+     },
+     {
+      "text": "হলুদ",
+      "value": "#f2c230"
+     },
+     {
+      "text": "সবুজ",
+      "value": "#2e9e5b"
+     },
+     {
+      "text": "বেগুনি",
+      "value": "#8a4fd1"
+     },
+     {
+      "text": "গোলাপি",
+      "value": "#ff5fa2"
+     }
+    ],
+    "item": [
+     {
+      "text": "ছাতা",
+      "kind": "umbrella"
+     },
+     {
+      "text": "ফিতা",
+      "kind": "ribbon"
+     },
+     {
+      "text": "টুপি",
+      "kind": "hat"
+     },
+     {
+      "text": "জুতা",
+      "kind": "shoes"
+     }
+    ]
+   },
+   "roundsToComplete": 8,
+   "startRung": 2
+  },
+  {
+   "id": "L64",
+   "title": "সাজের ঘর • পর্ব",
+   "story": "পুতুলকে সুন্দর সাজানোর পালা। সঠিক রঙ আর নাম মিলিয়ে পুতুল সাজাই।",
+   "rungs": [
+    "{color} {item}",
+    "{color} {item} পরাও",
+    "পুতুলের জন্য {color} {item} পরাও",
+    "সাবধানে পুতুলের জন্য {color} {item} পরাও"
+   ],
+   "slots": {
+    "color": [
+     {
+      "text": "লাল",
+      "value": "#d62839"
+     },
+     {
+      "text": "নীল",
+      "value": "#2a6fdb"
+     },
+     {
+      "text": "হলুদ",
+      "value": "#f2c230"
+     },
+     {
+      "text": "সবুজ",
+      "value": "#2e9e5b"
+     },
+     {
+      "text": "বেগুনি",
+      "value": "#8a4fd1"
+     },
+     {
+      "text": "গোলাপি",
+      "value": "#ff5fa2"
+     }
+    ],
+    "item": [
+     {
+      "text": "ফুল",
+      "kind": "flower"
+     },
+     {
+      "text": "জামা",
+      "kind": "dress"
+     },
+     {
+      "text": "চুড়ি",
+      "kind": "bangles"
+     },
+     {
+      "text": "চশমা",
+      "kind": "glasses"
+     }
+    ]
+   },
+   "roundsToComplete": 8,
+   "startRung": 2
+  },
+  {
+   "id": "L65",
+   "title": "পাখির ডাক • পর্ব",
+   "story": "পাখির ডাকে পুতুল গল্পের পথে এগোয়। আজকের পড়া একটু বেশি, সাবধানে চেষ্টা করি।",
+   "rungs": [
+    "{color} {item}",
+    "{color} {item} ও {color2} {item2}",
+    "পুতুলকে {color} {item} ও {color2} {item2} পরাও",
+    "আজ পুতুলকে {color} {item} ও {color2} {item2} পরাও"
+   ],
+   "slots": {
+    "color": [
+     {
+      "text": "লাল",
+      "value": "#d62839"
+     },
+     {
+      "text": "নীল",
+      "value": "#2a6fdb"
+     },
+     {
+      "text": "হলুদ",
+      "value": "#f2c230"
+     },
+     {
+      "text": "সবুজ",
+      "value": "#2e9e5b"
+     },
+     {
+      "text": "বেগুনি",
+      "value": "#8a4fd1"
+     },
+     {
+      "text": "গোলাপি",
+      "value": "#ff5fa2"
+     }
+    ],
+    "item": [
+     {
+      "text": "জুতা",
+      "kind": "shoes"
+     },
+     {
+      "text": "মালা",
+      "kind": "necklace"
+     },
+     {
+      "text": "ছাতা",
+      "kind": "umbrella"
+     },
+     {
+      "text": "ফিতা",
+      "kind": "ribbon"
+     }
+    ]
+   },
+   "roundsToComplete": 8,
+   "startRung": 2
+  },
+  {
+   "id": "L66",
+   "title": "নদীর পাড় • পর্ব",
+   "story": "নদীর ধারে দাঁড়িয়ে নতুন জিনিস বাছি। একটা রঙিন জিনিস বাছি ও পড়া শেষ করি।",
+   "rungs": [
+    "{color} {item}",
+    "{color} {item} দাও",
+    "পুতুলকে {color} {item} দাও",
+    "দয়া করে পুতুলকে {color} {item} দাও"
+   ],
+   "slots": {
+    "color": [
+     {
+      "text": "লাল",
+      "value": "#d62839"
+     },
+     {
+      "text": "নীল",
+      "value": "#2a6fdb"
+     },
+     {
+      "text": "হলুদ",
+      "value": "#f2c230"
+     },
+     {
+      "text": "সবুজ",
+      "value": "#2e9e5b"
+     },
+     {
+      "text": "বেগুনি",
+      "value": "#8a4fd1"
+     },
+     {
+      "text": "গোলাপি",
+      "value": "#ff5fa2"
+     }
+    ],
+    "item": [
+     {
+      "text": "চশমা",
+      "kind": "glasses"
+     },
+     {
+      "text": "বেলুন",
+      "kind": "balloon"
+     },
+     {
+      "text": "ফুল",
+      "kind": "flower"
+     },
+     {
+      "text": "জামা",
+      "kind": "dress"
+     }
+    ]
+   },
+   "roundsToComplete": 8,
+   "startRung": 2
+  },
+  {
+   "id": "L67",
+   "title": "আমগাছের ছায়া • পর্ব",
+   "story": "গাছের ছায়ায় একটু বিশ্রাম ও পড়া। বাক্য পড়ে ঠিক জিনিসটি পুতুলকে দিই।",
+   "rungs": [
+    "{color} {item}",
+    "{color} {item} পরাও",
+    "পুতুলের জন্য {color} {item} পরাও",
+    "সাবধানে পুতুলের জন্য {color} {item} পরাও"
+   ],
+   "slots": {
+    "color": [
+     {
+      "text": "লাল",
+      "value": "#d62839"
+     },
+     {
+      "text": "নীল",
+      "value": "#2a6fdb"
+     },
+     {
+      "text": "হলুদ",
+      "value": "#f2c230"
+     },
+     {
+      "text": "সবুজ",
+      "value": "#2e9e5b"
+     },
+     {
+      "text": "বেগুনি",
+      "value": "#8a4fd1"
+     },
+     {
+      "text": "গোলাপি",
+      "value": "#ff5fa2"
+     }
+    ],
+    "item": [
+     {
+      "text": "ফিতা",
+      "kind": "ribbon"
+     },
+     {
+      "text": "টুপি",
+      "kind": "hat"
+     },
+     {
+      "text": "জুতা",
+      "kind": "shoes"
+     },
+     {
+      "text": "মালা",
+      "kind": "necklace"
+     }
+    ]
+   },
+   "roundsToComplete": 8,
+   "startRung": 2
+  },
+  {
+   "id": "L68",
+   "title": "সূর্যের আলো • পর্ব",
+   "story": "প্রভাতে রোদ দেখে পুতুলের সাজ ঠিক করি। ধীরেসুস্থে পড়ি, তারপর সাজের জিনিস বাছি।",
+   "rungs": [
+    "{color} {item}",
+    "{color} {item} ও {color2} {item2}",
+    "পুতুলকে {color} {item} ও {color2} {item2} পরাও",
+    "আজ পুতুলকে {color} {item} ও {color2} {item2} পরাও"
+   ],
+   "slots": {
+    "color": [
+     {
+      "text": "লাল",
+      "value": "#d62839"
+     },
+     {
+      "text": "নীল",
+      "value": "#2a6fdb"
+     },
+     {
+      "text": "হলুদ",
+      "value": "#f2c230"
+     },
+     {
+      "text": "সবুজ",
+      "value": "#2e9e5b"
+     },
+     {
+      "text": "বেগুনি",
+      "value": "#8a4fd1"
+     },
+     {
+      "text": "গোলাপি",
+      "value": "#ff5fa2"
+     }
+    ],
+    "item": [
+     {
+      "text": "জামা",
+      "kind": "dress"
+     },
+     {
+      "text": "চুড়ি",
+      "kind": "bangles"
+     },
+     {
+      "text": "চশমা",
+      "kind": "glasses"
+     },
+     {
+      "text": "বেলুন",
+      "kind": "balloon"
+     }
+    ]
+   },
+   "roundsToComplete": 8,
+   "startRung": 2
+  },
+  {
+   "id": "L69",
+   "title": "বাজারের ভিড় • পর্ব",
+   "story": "বাজারে সবাই জিনিস বাছছে। সঠিক রঙ আর নাম মিলিয়ে পুতুল সাজাই।",
+   "rungs": [
+    "{color} {item}",
+    "{color} {item} দাও",
+    "পুতুলকে {color} {item} দাও",
+    "দয়া করে পুতুলকে {color} {item} দাও"
+   ],
+   "slots": {
+    "color": [
+     {
+      "text": "লাল",
+      "value": "#d62839"
+     },
+     {
+      "text": "নীল",
+      "value": "#2a6fdb"
+     },
+     {
+      "text": "হলুদ",
+      "value": "#f2c230"
+     },
+     {
+      "text": "সবুজ",
+      "value": "#2e9e5b"
+     },
+     {
+      "text": "বেগুনি",
+      "value": "#8a4fd1"
+     },
+     {
+      "text": "গোলাপি",
+      "value": "#ff5fa2"
+     }
+    ],
+    "item": [
+     {
+      "text": "মালা",
+      "kind": "necklace"
+     },
+     {
+      "text": "ছাতা",
+      "kind": "umbrella"
+     },
+     {
+      "text": "ফিতা",
+      "kind": "ribbon"
+     },
+     {
+      "text": "টুপি",
+      "kind": "hat"
+     }
+    ]
+   },
+   "roundsToComplete": 8,
+   "startRung": 2
+  },
+  {
+   "id": "L70",
+   "title": "মেলার আনন্দ • চূড়া",
+   "story": "মেলায় আনন্দের শেষ প্রস্তুতি নি। আজকের পড়া একটু বেশি, সাবধানে চেষ্টা করি।",
+   "rungs": [
+    "{color} {item}",
+    "{color} {item} পরাও",
+    "পুতুলের জন্য {color} {item} পরাও",
+    "সাবধানে পুতুলের জন্য {color} {item} পরাও"
+   ],
+   "slots": {
+    "color": [
+     {
+      "text": "লাল",
+      "value": "#d62839"
+     },
+     {
+      "text": "নীল",
+      "value": "#2a6fdb"
+     },
+     {
+      "text": "হলুদ",
+      "value": "#f2c230"
+     },
+     {
+      "text": "সবুজ",
+      "value": "#2e9e5b"
+     },
+     {
+      "text": "বেগুনি",
+      "value": "#8a4fd1"
+     },
+     {
+      "text": "গোলাপি",
+      "value": "#ff5fa2"
+     },
+     {
+      "text": "কালো",
+      "value": "#2d2d2d"
+     },
+     {
+      "text": "কমলা",
+      "value": "#f57c1f"
+     }
+    ],
+    "item": [
+     {
+      "text": "বেলুন",
+      "kind": "balloon"
+     },
+     {
+      "text": "ফুল",
+      "kind": "flower"
+     },
+     {
+      "text": "জামা",
+      "kind": "dress"
+     },
+     {
+      "text": "চুড়ি",
+      "kind": "bangles"
+     }
+    ]
+   },
+   "roundsToComplete": 8,
+   "startRung": 2
+  },
+  {
+   "id": "L71",
+   "title": "হাটের পথে • পর্ব",
+   "story": "হাটের পথে সাজের জিনিসের নাম পড়ি। একটা রঙিন জিনিস বাছি ও পড়া শেষ করি।",
+   "rungs": [
+    "{color} {item}",
+    "{color} {item} ও {color2} {item2}",
+    "পুতুলকে {color} {item} ও {color2} {item2} পরাও",
+    "আজ পুতুলকে {color} {item} ও {color2} {item2} পরাও"
+   ],
+   "slots": {
+    "color": [
+     {
+      "text": "লাল",
+      "value": "#d62839"
+     },
+     {
+      "text": "নীল",
+      "value": "#2a6fdb"
+     },
+     {
+      "text": "হলুদ",
+      "value": "#f2c230"
+     },
+     {
+      "text": "সবুজ",
+      "value": "#2e9e5b"
+     },
+     {
+      "text": "বেগুনি",
+      "value": "#8a4fd1"
+     },
+     {
+      "text": "গোলাপি",
+      "value": "#ff5fa2"
+     },
+     {
+      "text": "কালো",
+      "value": "#2d2d2d"
+     },
+     {
+      "text": "কমলা",
+      "value": "#f57c1f"
+     }
+    ],
+    "item": [
+     {
+      "text": "টুপি",
+      "kind": "hat"
+     },
+     {
+      "text": "জুতা",
+      "kind": "shoes"
+     },
+     {
+      "text": "মালা",
+      "kind": "necklace"
+     },
+     {
+      "text": "ছাতা",
+      "kind": "umbrella"
+     }
+    ]
+   },
+   "roundsToComplete": 8,
+   "startRung": 2
+  },
+  {
+   "id": "L72",
+   "title": "গ্রামের মাঠ • পর্ব",
+   "story": "মাঠ পেরিয়ে মেলা দেখতে প্রস্তুতি নি। বাক্য পড়ে ঠিক জিনিসটি পুতুলকে দিই।",
+   "rungs": [
+    "{color} {item}",
+    "{color} {item} দাও",
+    "পুতুলকে {color} {item} দাও",
+    "দয়া করে পুতুলকে {color} {item} দাও"
+   ],
+   "slots": {
+    "color": [
+     {
+      "text": "লাল",
+      "value": "#d62839"
+     },
+     {
+      "text": "নীল",
+      "value": "#2a6fdb"
+     },
+     {
+      "text": "হলুদ",
+      "value": "#f2c230"
+     },
+     {
+      "text": "সবুজ",
+      "value": "#2e9e5b"
+     },
+     {
+      "text": "বেগুনি",
+      "value": "#8a4fd1"
+     },
+     {
+      "text": "গোলাপি",
+      "value": "#ff5fa2"
+     },
+     {
+      "text": "কালো",
+      "value": "#2d2d2d"
+     },
+     {
+      "text": "কমলা",
+      "value": "#f57c1f"
+     }
+    ],
+    "item": [
+     {
+      "text": "চুড়ি",
+      "kind": "bangles"
+     },
+     {
+      "text": "চশমা",
+      "kind": "glasses"
+     },
+     {
+      "text": "বেলুন",
+      "kind": "balloon"
+     },
+     {
+      "text": "ফুল",
+      "kind": "flower"
+     }
+    ]
+   },
+   "roundsToComplete": 8,
+   "startRung": 2
+  },
+  {
+   "id": "L73",
+   "title": "রঙের কারবার • পর্ব",
+   "story": "দোকানের রঙিন জিনিসগুলো চিনি। ধীরেসুস্থে পড়ি, তারপর সাজের জিনিস বাছি।",
+   "rungs": [
+    "{color} {item}",
+    "{color} {item} পরাও",
+    "পুতুলের জন্য {color} {item} পরাও",
+    "সাবধানে পুতুলের জন্য {color} {item} পরাও"
+   ],
+   "slots": {
+    "color": [
+     {
+      "text": "লাল",
+      "value": "#d62839"
+     },
+     {
+      "text": "নীল",
+      "value": "#2a6fdb"
+     },
+     {
+      "text": "হলুদ",
+      "value": "#f2c230"
+     },
+     {
+      "text": "সবুজ",
+      "value": "#2e9e5b"
+     },
+     {
+      "text": "বেগুনি",
+      "value": "#8a4fd1"
+     },
+     {
+      "text": "গোলাপি",
+      "value": "#ff5fa2"
+     },
+     {
+      "text": "কালো",
+      "value": "#2d2d2d"
+     },
+     {
+      "text": "কমলা",
+      "value": "#f57c1f"
+     }
+    ],
+    "item": [
+     {
+      "text": "ছাতা",
+      "kind": "umbrella"
+     },
+     {
+      "text": "ফিতা",
+      "kind": "ribbon"
+     },
+     {
+      "text": "টুপি",
+      "kind": "hat"
+     },
+     {
+      "text": "জুতা",
+      "kind": "shoes"
+     }
+    ]
+   },
+   "roundsToComplete": 8,
+   "startRung": 2
+  },
+  {
+   "id": "L74",
+   "title": "সাজের ঘর • পর্ব",
+   "story": "পুতুলকে সুন্দর সাজানোর পালা। সঠিক রঙ আর নাম মিলিয়ে পুতুল সাজাই।",
+   "rungs": [
+    "{color} {item}",
+    "{color} {item} ও {color2} {item2}",
+    "পুতুলকে {color} {item} ও {color2} {item2} পরাও",
+    "আজ পুতুলকে {color} {item} ও {color2} {item2} পরাও"
+   ],
+   "slots": {
+    "color": [
+     {
+      "text": "লাল",
+      "value": "#d62839"
+     },
+     {
+      "text": "নীল",
+      "value": "#2a6fdb"
+     },
+     {
+      "text": "হলুদ",
+      "value": "#f2c230"
+     },
+     {
+      "text": "সবুজ",
+      "value": "#2e9e5b"
+     },
+     {
+      "text": "বেগুনি",
+      "value": "#8a4fd1"
+     },
+     {
+      "text": "গোলাপি",
+      "value": "#ff5fa2"
+     },
+     {
+      "text": "কালো",
+      "value": "#2d2d2d"
+     },
+     {
+      "text": "কমলা",
+      "value": "#f57c1f"
+     }
+    ],
+    "item": [
+     {
+      "text": "ফুল",
+      "kind": "flower"
+     },
+     {
+      "text": "জামা",
+      "kind": "dress"
+     },
+     {
+      "text": "চুড়ি",
+      "kind": "bangles"
+     },
+     {
+      "text": "চশমা",
+      "kind": "glasses"
+     }
+    ]
+   },
+   "roundsToComplete": 8,
+   "startRung": 2
+  },
+  {
+   "id": "L75",
+   "title": "পাখির ডাক • পর্ব",
+   "story": "পাখির ডাকে পুতুল গল্পের পথে এগোয়। আজকের পড়া একটু বেশি, সাবধানে চেষ্টা করি।",
+   "rungs": [
+    "{color} {item}",
+    "{color} {item} দাও",
+    "পুতুলকে {color} {item} দাও",
+    "দয়া করে পুতুলকে {color} {item} দাও"
+   ],
+   "slots": {
+    "color": [
+     {
+      "text": "লাল",
+      "value": "#d62839"
+     },
+     {
+      "text": "নীল",
+      "value": "#2a6fdb"
+     },
+     {
+      "text": "হলুদ",
+      "value": "#f2c230"
+     },
+     {
+      "text": "সবুজ",
+      "value": "#2e9e5b"
+     },
+     {
+      "text": "বেগুনি",
+      "value": "#8a4fd1"
+     },
+     {
+      "text": "গোলাপি",
+      "value": "#ff5fa2"
+     },
+     {
+      "text": "কালো",
+      "value": "#2d2d2d"
+     },
+     {
+      "text": "কমলা",
+      "value": "#f57c1f"
+     }
+    ],
+    "item": [
+     {
+      "text": "জুতা",
+      "kind": "shoes"
+     },
+     {
+      "text": "মালা",
+      "kind": "necklace"
+     },
+     {
+      "text": "ছাতা",
+      "kind": "umbrella"
+     },
+     {
+      "text": "ফিতা",
+      "kind": "ribbon"
+     }
+    ]
+   },
+   "roundsToComplete": 10,
+   "startRung": 3
+  },
+  {
+   "id": "L76",
+   "title": "নদীর পাড় • পর্ব",
+   "story": "নদীর ধারে দাঁড়িয়ে নতুন জিনিস বাছি। একটা রঙিন জিনিস বাছি ও পড়া শেষ করি।",
+   "rungs": [
+    "{color} {item}",
+    "{color} {item} পরাও",
+    "পুতুলের জন্য {color} {item} পরাও",
+    "সাবধানে পুতুলের জন্য {color} {item} পরাও"
+   ],
+   "slots": {
+    "color": [
+     {
+      "text": "লাল",
+      "value": "#d62839"
+     },
+     {
+      "text": "নীল",
+      "value": "#2a6fdb"
+     },
+     {
+      "text": "হলুদ",
+      "value": "#f2c230"
+     },
+     {
+      "text": "সবুজ",
+      "value": "#2e9e5b"
+     },
+     {
+      "text": "বেগুনি",
+      "value": "#8a4fd1"
+     },
+     {
+      "text": "গোলাপি",
+      "value": "#ff5fa2"
+     },
+     {
+      "text": "কালো",
+      "value": "#2d2d2d"
+     },
+     {
+      "text": "কমলা",
+      "value": "#f57c1f"
+     }
+    ],
+    "item": [
+     {
+      "text": "চশমা",
+      "kind": "glasses"
+     },
+     {
+      "text": "বেলুন",
+      "kind": "balloon"
+     },
+     {
+      "text": "ফুল",
+      "kind": "flower"
+     },
+     {
+      "text": "জামা",
+      "kind": "dress"
+     }
+    ]
+   },
+   "roundsToComplete": 10,
+   "startRung": 3
+  },
+  {
+   "id": "L77",
+   "title": "আমগাছের ছায়া • পর্ব",
+   "story": "গাছের ছায়ায় একটু বিশ্রাম ও পড়া। বাক্য পড়ে ঠিক জিনিসটি পুতুলকে দিই।",
+   "rungs": [
+    "{color} {item}",
+    "{color} {item} ও {color2} {item2}",
+    "পুতুলকে {color} {item} ও {color2} {item2} পরাও",
+    "আজ পুতুলকে {color} {item} ও {color2} {item2} পরাও"
+   ],
+   "slots": {
+    "color": [
+     {
+      "text": "লাল",
+      "value": "#d62839"
+     },
+     {
+      "text": "নীল",
+      "value": "#2a6fdb"
+     },
+     {
+      "text": "হলুদ",
+      "value": "#f2c230"
+     },
+     {
+      "text": "সবুজ",
+      "value": "#2e9e5b"
+     },
+     {
+      "text": "বেগুনি",
+      "value": "#8a4fd1"
+     },
+     {
+      "text": "গোলাপি",
+      "value": "#ff5fa2"
+     },
+     {
+      "text": "কালো",
+      "value": "#2d2d2d"
+     },
+     {
+      "text": "কমলা",
+      "value": "#f57c1f"
+     }
+    ],
+    "item": [
+     {
+      "text": "ফিতা",
+      "kind": "ribbon"
+     },
+     {
+      "text": "টুপি",
+      "kind": "hat"
+     },
+     {
+      "text": "জুতা",
+      "kind": "shoes"
+     },
+     {
+      "text": "মালা",
+      "kind": "necklace"
+     }
+    ]
+   },
+   "roundsToComplete": 10,
+   "startRung": 3
+  },
+  {
+   "id": "L78",
+   "title": "সূর্যের আলো • পর্ব",
+   "story": "প্রভাতে রোদ দেখে পুতুলের সাজ ঠিক করি। ধীরেসুস্থে পড়ি, তারপর সাজের জিনিস বাছি।",
+   "rungs": [
+    "{color} {item}",
+    "{color} {item} দাও",
+    "পুতুলকে {color} {item} দাও",
+    "দয়া করে পুতুলকে {color} {item} দাও"
+   ],
+   "slots": {
+    "color": [
+     {
+      "text": "লাল",
+      "value": "#d62839"
+     },
+     {
+      "text": "নীল",
+      "value": "#2a6fdb"
+     },
+     {
+      "text": "হলুদ",
+      "value": "#f2c230"
+     },
+     {
+      "text": "সবুজ",
+      "value": "#2e9e5b"
+     },
+     {
+      "text": "বেগুনি",
+      "value": "#8a4fd1"
+     },
+     {
+      "text": "গোলাপি",
+      "value": "#ff5fa2"
+     },
+     {
+      "text": "কালো",
+      "value": "#2d2d2d"
+     },
+     {
+      "text": "কমলা",
+      "value": "#f57c1f"
+     }
+    ],
+    "item": [
+     {
+      "text": "জামা",
+      "kind": "dress"
+     },
+     {
+      "text": "চুড়ি",
+      "kind": "bangles"
+     },
+     {
+      "text": "চশমা",
+      "kind": "glasses"
+     },
+     {
+      "text": "বেলুন",
+      "kind": "balloon"
+     }
+    ]
+   },
+   "roundsToComplete": 10,
+   "startRung": 3
+  },
+  {
+   "id": "L79",
+   "title": "বাজারের ভিড় • পর্ব",
+   "story": "বাজারে সবাই জিনিস বাছছে। সঠিক রঙ আর নাম মিলিয়ে পুতুল সাজাই।",
+   "rungs": [
+    "{color} {item}",
+    "{color} {item} পরাও",
+    "পুতুলের জন্য {color} {item} পরাও",
+    "সাবধানে পুতুলের জন্য {color} {item} পরাও"
+   ],
+   "slots": {
+    "color": [
+     {
+      "text": "লাল",
+      "value": "#d62839"
+     },
+     {
+      "text": "নীল",
+      "value": "#2a6fdb"
+     },
+     {
+      "text": "হলুদ",
+      "value": "#f2c230"
+     },
+     {
+      "text": "সবুজ",
+      "value": "#2e9e5b"
+     },
+     {
+      "text": "বেগুনি",
+      "value": "#8a4fd1"
+     },
+     {
+      "text": "গোলাপি",
+      "value": "#ff5fa2"
+     },
+     {
+      "text": "কালো",
+      "value": "#2d2d2d"
+     },
+     {
+      "text": "কমলা",
+      "value": "#f57c1f"
+     }
+    ],
+    "item": [
+     {
+      "text": "মালা",
+      "kind": "necklace"
+     },
+     {
+      "text": "ছাতা",
+      "kind": "umbrella"
+     },
+     {
+      "text": "ফিতা",
+      "kind": "ribbon"
+     },
+     {
+      "text": "টুপি",
+      "kind": "hat"
+     }
+    ]
+   },
+   "roundsToComplete": 10,
+   "startRung": 3
+  },
+  {
+   "id": "L80",
+   "title": "মেলার আনন্দ • চূড়া",
+   "story": "মেলায় আনন্দের শেষ প্রস্তুতি নি। আজকের পড়া একটু বেশি, সাবধানে চেষ্টা করি।",
+   "rungs": [
+    "{color} {item}",
+    "{color} {item} ও {color2} {item2}",
+    "পুতুলকে {color} {item} ও {color2} {item2} পরাও",
+    "আজ পুতুলকে {color} {item} ও {color2} {item2} পরাও"
+   ],
+   "slots": {
+    "color": [
+     {
+      "text": "লাল",
+      "value": "#d62839"
+     },
+     {
+      "text": "নীল",
+      "value": "#2a6fdb"
+     },
+     {
+      "text": "হলুদ",
+      "value": "#f2c230"
+     },
+     {
+      "text": "সবুজ",
+      "value": "#2e9e5b"
+     },
+     {
+      "text": "বেগুনি",
+      "value": "#8a4fd1"
+     },
+     {
+      "text": "গোলাপি",
+      "value": "#ff5fa2"
+     },
+     {
+      "text": "কালো",
+      "value": "#2d2d2d"
+     },
+     {
+      "text": "কমলা",
+      "value": "#f57c1f"
+     }
+    ],
+    "item": [
+     {
+      "text": "বেলুন",
+      "kind": "balloon"
+     },
+     {
+      "text": "ফুল",
+      "kind": "flower"
+     },
+     {
+      "text": "জামা",
+      "kind": "dress"
+     },
+     {
+      "text": "চুড়ি",
+      "kind": "bangles"
+     },
+     {
+      "text": "চশমা",
+      "kind": "glasses"
+     }
+    ]
+   },
+   "roundsToComplete": 10,
+   "startRung": 3
+  },
+  {
+   "id": "L81",
+   "title": "হাটের পথে • পর্ব",
+   "story": "হাটের পথে সাজের জিনিসের নাম পড়ি। একটা রঙিন জিনিস বাছি ও পড়া শেষ করি।",
+   "rungs": [
+    "{color} {item}",
+    "{color} {item} দাও",
+    "পুতুলকে {color} {item} দাও",
+    "দয়া করে পুতুলকে {color} {item} দাও"
+   ],
+   "slots": {
+    "color": [
+     {
+      "text": "লাল",
+      "value": "#d62839"
+     },
+     {
+      "text": "নীল",
+      "value": "#2a6fdb"
+     },
+     {
+      "text": "হলুদ",
+      "value": "#f2c230"
+     },
+     {
+      "text": "সবুজ",
+      "value": "#2e9e5b"
+     },
+     {
+      "text": "বেগুনি",
+      "value": "#8a4fd1"
+     },
+     {
+      "text": "গোলাপি",
+      "value": "#ff5fa2"
+     },
+     {
+      "text": "কালো",
+      "value": "#2d2d2d"
+     },
+     {
+      "text": "কমলা",
+      "value": "#f57c1f"
+     }
+    ],
+    "item": [
+     {
+      "text": "টুপি",
+      "kind": "hat"
+     },
+     {
+      "text": "জুতা",
+      "kind": "shoes"
+     },
+     {
+      "text": "মালা",
+      "kind": "necklace"
+     },
+     {
+      "text": "ছাতা",
+      "kind": "umbrella"
+     },
+     {
+      "text": "ফিতা",
+      "kind": "ribbon"
+     }
+    ]
+   },
+   "roundsToComplete": 10,
+   "startRung": 3
+  },
+  {
+   "id": "L82",
+   "title": "গ্রামের মাঠ • পর্ব",
+   "story": "মাঠ পেরিয়ে মেলা দেখতে প্রস্তুতি নি। বাক্য পড়ে ঠিক জিনিসটি পুতুলকে দিই।",
+   "rungs": [
+    "{color} {item}",
+    "{color} {item} পরাও",
+    "পুতুলের জন্য {color} {item} পরাও",
+    "সাবধানে পুতুলের জন্য {color} {item} পরাও"
+   ],
+   "slots": {
+    "color": [
+     {
+      "text": "লাল",
+      "value": "#d62839"
+     },
+     {
+      "text": "নীল",
+      "value": "#2a6fdb"
+     },
+     {
+      "text": "হলুদ",
+      "value": "#f2c230"
+     },
+     {
+      "text": "সবুজ",
+      "value": "#2e9e5b"
+     },
+     {
+      "text": "বেগুনি",
+      "value": "#8a4fd1"
+     },
+     {
+      "text": "গোলাপি",
+      "value": "#ff5fa2"
+     },
+     {
+      "text": "কালো",
+      "value": "#2d2d2d"
+     },
+     {
+      "text": "কমলা",
+      "value": "#f57c1f"
+     }
+    ],
+    "item": [
+     {
+      "text": "চুড়ি",
+      "kind": "bangles"
+     },
+     {
+      "text": "চশমা",
+      "kind": "glasses"
+     },
+     {
+      "text": "বেলুন",
+      "kind": "balloon"
+     },
+     {
+      "text": "ফুল",
+      "kind": "flower"
+     },
+     {
+      "text": "জামা",
+      "kind": "dress"
+     }
+    ]
+   },
+   "roundsToComplete": 10,
+   "startRung": 3
+  },
+  {
+   "id": "L83",
+   "title": "রঙের কারবার • পর্ব",
+   "story": "দোকানের রঙিন জিনিসগুলো চিনি। ধীরেসুস্থে পড়ি, তারপর সাজের জিনিস বাছি।",
+   "rungs": [
+    "{color} {item}",
+    "{color} {item} ও {color2} {item2}",
+    "পুতুলকে {color} {item} ও {color2} {item2} পরাও",
+    "আজ পুতুলকে {color} {item} ও {color2} {item2} পরাও"
+   ],
+   "slots": {
+    "color": [
+     {
+      "text": "লাল",
+      "value": "#d62839"
+     },
+     {
+      "text": "নীল",
+      "value": "#2a6fdb"
+     },
+     {
+      "text": "হলুদ",
+      "value": "#f2c230"
+     },
+     {
+      "text": "সবুজ",
+      "value": "#2e9e5b"
+     },
+     {
+      "text": "বেগুনি",
+      "value": "#8a4fd1"
+     },
+     {
+      "text": "গোলাপি",
+      "value": "#ff5fa2"
+     },
+     {
+      "text": "কালো",
+      "value": "#2d2d2d"
+     },
+     {
+      "text": "কমলা",
+      "value": "#f57c1f"
+     }
+    ],
+    "item": [
+     {
+      "text": "ছাতা",
+      "kind": "umbrella"
+     },
+     {
+      "text": "ফিতা",
+      "kind": "ribbon"
+     },
+     {
+      "text": "টুপি",
+      "kind": "hat"
+     },
+     {
+      "text": "জুতা",
+      "kind": "shoes"
+     },
+     {
+      "text": "মালা",
+      "kind": "necklace"
+     }
+    ]
+   },
+   "roundsToComplete": 10,
+   "startRung": 3
+  },
+  {
+   "id": "L84",
+   "title": "সাজের ঘর • পর্ব",
+   "story": "পুতুলকে সুন্দর সাজানোর পালা। সঠিক রঙ আর নাম মিলিয়ে পুতুল সাজাই।",
+   "rungs": [
+    "{color} {item}",
+    "{color} {item} দাও",
+    "পুতুলকে {color} {item} দাও",
+    "দয়া করে পুতুলকে {color} {item} দাও"
+   ],
+   "slots": {
+    "color": [
+     {
+      "text": "লাল",
+      "value": "#d62839"
+     },
+     {
+      "text": "নীল",
+      "value": "#2a6fdb"
+     },
+     {
+      "text": "হলুদ",
+      "value": "#f2c230"
+     },
+     {
+      "text": "সবুজ",
+      "value": "#2e9e5b"
+     },
+     {
+      "text": "বেগুনি",
+      "value": "#8a4fd1"
+     },
+     {
+      "text": "গোলাপি",
+      "value": "#ff5fa2"
+     },
+     {
+      "text": "কালো",
+      "value": "#2d2d2d"
+     },
+     {
+      "text": "কমলা",
+      "value": "#f57c1f"
+     }
+    ],
+    "item": [
+     {
+      "text": "ফুল",
+      "kind": "flower"
+     },
+     {
+      "text": "জামা",
+      "kind": "dress"
+     },
+     {
+      "text": "চুড়ি",
+      "kind": "bangles"
+     },
+     {
+      "text": "চশমা",
+      "kind": "glasses"
+     },
+     {
+      "text": "বেলুন",
+      "kind": "balloon"
+     }
+    ]
+   },
+   "roundsToComplete": 10,
+   "startRung": 3
+  },
+  {
+   "id": "L85",
+   "title": "পাখির ডাক • পর্ব",
+   "story": "পাখির ডাকে পুতুল গল্পের পথে এগোয়। আজকের পড়া একটু বেশি, সাবধানে চেষ্টা করি।",
+   "rungs": [
+    "{color} {item}",
+    "{color} {item} পরাও",
+    "পুতুলের জন্য {color} {item} পরাও",
+    "সাবধানে পুতুলের জন্য {color} {item} পরাও"
+   ],
+   "slots": {
+    "color": [
+     {
+      "text": "লাল",
+      "value": "#d62839"
+     },
+     {
+      "text": "নীল",
+      "value": "#2a6fdb"
+     },
+     {
+      "text": "হলুদ",
+      "value": "#f2c230"
+     },
+     {
+      "text": "সবুজ",
+      "value": "#2e9e5b"
+     },
+     {
+      "text": "বেগুনি",
+      "value": "#8a4fd1"
+     },
+     {
+      "text": "গোলাপি",
+      "value": "#ff5fa2"
+     },
+     {
+      "text": "কালো",
+      "value": "#2d2d2d"
+     },
+     {
+      "text": "কমলা",
+      "value": "#f57c1f"
+     }
+    ],
+    "item": [
+     {
+      "text": "জুতা",
+      "kind": "shoes"
+     },
+     {
+      "text": "মালা",
+      "kind": "necklace"
+     },
+     {
+      "text": "ছাতা",
+      "kind": "umbrella"
+     },
+     {
+      "text": "ফিতা",
+      "kind": "ribbon"
+     },
+     {
+      "text": "টুপি",
+      "kind": "hat"
+     }
+    ]
+   },
+   "roundsToComplete": 10,
+   "startRung": 3
+  },
+  {
+   "id": "L86",
+   "title": "নদীর পাড় • পর্ব",
+   "story": "নদীর ধারে দাঁড়িয়ে নতুন জিনিস বাছি। একটা রঙিন জিনিস বাছি ও পড়া শেষ করি।",
+   "rungs": [
+    "{color} {item}",
+    "{color} {item} ও {color2} {item2}",
+    "পুতুলকে {color} {item} ও {color2} {item2} পরাও",
+    "আজ পুতুলকে {color} {item} ও {color2} {item2} পরাও"
+   ],
+   "slots": {
+    "color": [
+     {
+      "text": "লাল",
+      "value": "#d62839"
+     },
+     {
+      "text": "নীল",
+      "value": "#2a6fdb"
+     },
+     {
+      "text": "হলুদ",
+      "value": "#f2c230"
+     },
+     {
+      "text": "সবুজ",
+      "value": "#2e9e5b"
+     },
+     {
+      "text": "বেগুনি",
+      "value": "#8a4fd1"
+     },
+     {
+      "text": "গোলাপি",
+      "value": "#ff5fa2"
+     },
+     {
+      "text": "কালো",
+      "value": "#2d2d2d"
+     },
+     {
+      "text": "কমলা",
+      "value": "#f57c1f"
+     }
+    ],
+    "item": [
+     {
+      "text": "চশমা",
+      "kind": "glasses"
+     },
+     {
+      "text": "বেলুন",
+      "kind": "balloon"
+     },
+     {
+      "text": "ফুল",
+      "kind": "flower"
+     },
+     {
+      "text": "জামা",
+      "kind": "dress"
+     },
+     {
+      "text": "চুড়ি",
+      "kind": "bangles"
+     }
+    ]
+   },
+   "roundsToComplete": 10,
+   "startRung": 3
+  },
+  {
+   "id": "L87",
+   "title": "আমগাছের ছায়া • পর্ব",
+   "story": "গাছের ছায়ায় একটু বিশ্রাম ও পড়া। বাক্য পড়ে ঠিক জিনিসটি পুতুলকে দিই।",
+   "rungs": [
+    "{color} {item}",
+    "{color} {item} দাও",
+    "পুতুলকে {color} {item} দাও",
+    "দয়া করে পুতুলকে {color} {item} দাও"
+   ],
+   "slots": {
+    "color": [
+     {
+      "text": "লাল",
+      "value": "#d62839"
+     },
+     {
+      "text": "নীল",
+      "value": "#2a6fdb"
+     },
+     {
+      "text": "হলুদ",
+      "value": "#f2c230"
+     },
+     {
+      "text": "সবুজ",
+      "value": "#2e9e5b"
+     },
+     {
+      "text": "বেগুনি",
+      "value": "#8a4fd1"
+     },
+     {
+      "text": "গোলাপি",
+      "value": "#ff5fa2"
+     },
+     {
+      "text": "কালো",
+      "value": "#2d2d2d"
+     },
+     {
+      "text": "কমলা",
+      "value": "#f57c1f"
+     }
+    ],
+    "item": [
+     {
+      "text": "ফিতা",
+      "kind": "ribbon"
+     },
+     {
+      "text": "টুপি",
+      "kind": "hat"
+     },
+     {
+      "text": "জুতা",
+      "kind": "shoes"
+     },
+     {
+      "text": "মালা",
+      "kind": "necklace"
+     },
+     {
+      "text": "ছাতা",
+      "kind": "umbrella"
+     }
+    ]
+   },
+   "roundsToComplete": 10,
+   "startRung": 3
+  },
+  {
+   "id": "L88",
+   "title": "সূর্যের আলো • পর্ব",
+   "story": "প্রভাতে রোদ দেখে পুতুলের সাজ ঠিক করি। ধীরেসুস্থে পড়ি, তারপর সাজের জিনিস বাছি।",
+   "rungs": [
+    "{color} {item}",
+    "{color} {item} পরাও",
+    "পুতুলের জন্য {color} {item} পরাও",
+    "সাবধানে পুতুলের জন্য {color} {item} পরাও"
+   ],
+   "slots": {
+    "color": [
+     {
+      "text": "লাল",
+      "value": "#d62839"
+     },
+     {
+      "text": "নীল",
+      "value": "#2a6fdb"
+     },
+     {
+      "text": "হলুদ",
+      "value": "#f2c230"
+     },
+     {
+      "text": "সবুজ",
+      "value": "#2e9e5b"
+     },
+     {
+      "text": "বেগুনি",
+      "value": "#8a4fd1"
+     },
+     {
+      "text": "গোলাপি",
+      "value": "#ff5fa2"
+     },
+     {
+      "text": "কালো",
+      "value": "#2d2d2d"
+     },
+     {
+      "text": "কমলা",
+      "value": "#f57c1f"
+     }
+    ],
+    "item": [
+     {
+      "text": "জামা",
+      "kind": "dress"
+     },
+     {
+      "text": "চুড়ি",
+      "kind": "bangles"
+     },
+     {
+      "text": "চশমা",
+      "kind": "glasses"
+     },
+     {
+      "text": "বেলুন",
+      "kind": "balloon"
+     },
+     {
+      "text": "ফুল",
+      "kind": "flower"
+     }
+    ]
+   },
+   "roundsToComplete": 10,
+   "startRung": 3
+  },
+  {
+   "id": "L89",
+   "title": "বাজারের ভিড় • পর্ব",
+   "story": "বাজারে সবাই জিনিস বাছছে। সঠিক রঙ আর নাম মিলিয়ে পুতুল সাজাই।",
+   "rungs": [
+    "{color} {item}",
+    "{color} {item} ও {color2} {item2}",
+    "পুতুলকে {color} {item} ও {color2} {item2} পরাও",
+    "আজ পুতুলকে {color} {item} ও {color2} {item2} পরাও"
+   ],
+   "slots": {
+    "color": [
+     {
+      "text": "লাল",
+      "value": "#d62839"
+     },
+     {
+      "text": "নীল",
+      "value": "#2a6fdb"
+     },
+     {
+      "text": "হলুদ",
+      "value": "#f2c230"
+     },
+     {
+      "text": "সবুজ",
+      "value": "#2e9e5b"
+     },
+     {
+      "text": "বেগুনি",
+      "value": "#8a4fd1"
+     },
+     {
+      "text": "গোলাপি",
+      "value": "#ff5fa2"
+     },
+     {
+      "text": "কালো",
+      "value": "#2d2d2d"
+     },
+     {
+      "text": "কমলা",
+      "value": "#f57c1f"
+     }
+    ],
+    "item": [
+     {
+      "text": "মালা",
+      "kind": "necklace"
+     },
+     {
+      "text": "ছাতা",
+      "kind": "umbrella"
+     },
+     {
+      "text": "ফিতা",
+      "kind": "ribbon"
+     },
+     {
+      "text": "টুপি",
+      "kind": "hat"
+     },
+     {
+      "text": "জুতা",
+      "kind": "shoes"
+     }
+    ]
+   },
+   "roundsToComplete": 10,
+   "startRung": 3
+  },
+  {
+   "id": "L90",
+   "title": "মেলার আনন্দ • চূড়া",
+   "story": "মেলায় আনন্দের শেষ প্রস্তুতি নি। আজকের পড়া একটু বেশি, সাবধানে চেষ্টা করি।",
+   "rungs": [
+    "{color} {item}",
+    "{color} {item} দাও",
+    "পুতুলকে {color} {item} দাও",
+    "দয়া করে পুতুলকে {color} {item} দাও"
+   ],
+   "slots": {
+    "color": [
+     {
+      "text": "লাল",
+      "value": "#d62839"
+     },
+     {
+      "text": "নীল",
+      "value": "#2a6fdb"
+     },
+     {
+      "text": "হলুদ",
+      "value": "#f2c230"
+     },
+     {
+      "text": "সবুজ",
+      "value": "#2e9e5b"
+     },
+     {
+      "text": "বেগুনি",
+      "value": "#8a4fd1"
+     },
+     {
+      "text": "গোলাপি",
+      "value": "#ff5fa2"
+     },
+     {
+      "text": "কালো",
+      "value": "#2d2d2d"
+     },
+     {
+      "text": "কমলা",
+      "value": "#f57c1f"
+     }
+    ],
+    "item": [
+     {
+      "text": "বেলুন",
+      "kind": "balloon"
+     },
+     {
+      "text": "ফুল",
+      "kind": "flower"
+     },
+     {
+      "text": "জামা",
+      "kind": "dress"
+     },
+     {
+      "text": "চুড়ি",
+      "kind": "bangles"
+     },
+     {
+      "text": "চশমা",
+      "kind": "glasses"
+     }
+    ]
+   },
+   "roundsToComplete": 10,
+   "startRung": 3
+  },
+  {
+   "id": "L91",
+   "title": "হাটের পথে • পর্ব",
+   "story": "হাটের পথে সাজের জিনিসের নাম পড়ি। একটা রঙিন জিনিস বাছি ও পড়া শেষ করি।",
+   "rungs": [
+    "{color} {item}",
+    "{color} {item} পরাও",
+    "পুতুলের জন্য {color} {item} পরাও",
+    "সাবধানে পুতুলের জন্য {color} {item} পরাও"
+   ],
+   "slots": {
+    "color": [
+     {
+      "text": "লাল",
+      "value": "#d62839"
+     },
+     {
+      "text": "নীল",
+      "value": "#2a6fdb"
+     },
+     {
+      "text": "হলুদ",
+      "value": "#f2c230"
+     },
+     {
+      "text": "সবুজ",
+      "value": "#2e9e5b"
+     },
+     {
+      "text": "বেগুনি",
+      "value": "#8a4fd1"
+     },
+     {
+      "text": "গোলাপি",
+      "value": "#ff5fa2"
+     },
+     {
+      "text": "কালো",
+      "value": "#2d2d2d"
+     },
+     {
+      "text": "কমলা",
+      "value": "#f57c1f"
+     }
+    ],
+    "item": [
+     {
+      "text": "টুপি",
+      "kind": "hat"
+     },
+     {
+      "text": "জুতা",
+      "kind": "shoes"
+     },
+     {
+      "text": "মালা",
+      "kind": "necklace"
+     },
+     {
+      "text": "ছাতা",
+      "kind": "umbrella"
+     },
+     {
+      "text": "ফিতা",
+      "kind": "ribbon"
+     }
+    ]
+   },
+   "roundsToComplete": 10,
+   "startRung": 3
+  },
+  {
+   "id": "L92",
+   "title": "গ্রামের মাঠ • পর্ব",
+   "story": "মাঠ পেরিয়ে মেলা দেখতে প্রস্তুতি নি। বাক্য পড়ে ঠিক জিনিসটি পুতুলকে দিই।",
+   "rungs": [
+    "{color} {item}",
+    "{color} {item} ও {color2} {item2}",
+    "পুতুলকে {color} {item} ও {color2} {item2} পরাও",
+    "আজ পুতুলকে {color} {item} ও {color2} {item2} পরাও"
+   ],
+   "slots": {
+    "color": [
+     {
+      "text": "লাল",
+      "value": "#d62839"
+     },
+     {
+      "text": "নীল",
+      "value": "#2a6fdb"
+     },
+     {
+      "text": "হলুদ",
+      "value": "#f2c230"
+     },
+     {
+      "text": "সবুজ",
+      "value": "#2e9e5b"
+     },
+     {
+      "text": "বেগুনি",
+      "value": "#8a4fd1"
+     },
+     {
+      "text": "গোলাপি",
+      "value": "#ff5fa2"
+     },
+     {
+      "text": "কালো",
+      "value": "#2d2d2d"
+     },
+     {
+      "text": "কমলা",
+      "value": "#f57c1f"
+     }
+    ],
+    "item": [
+     {
+      "text": "চুড়ি",
+      "kind": "bangles"
+     },
+     {
+      "text": "চশমা",
+      "kind": "glasses"
+     },
+     {
+      "text": "বেলুন",
+      "kind": "balloon"
+     },
+     {
+      "text": "ফুল",
+      "kind": "flower"
+     },
+     {
+      "text": "জামা",
+      "kind": "dress"
+     }
+    ]
+   },
+   "roundsToComplete": 10,
+   "startRung": 3
+  },
+  {
+   "id": "L93",
+   "title": "রঙের কারবার • পর্ব",
+   "story": "দোকানের রঙিন জিনিসগুলো চিনি। ধীরেসুস্থে পড়ি, তারপর সাজের জিনিস বাছি।",
+   "rungs": [
+    "{color} {item}",
+    "{color} {item} দাও",
+    "পুতুলকে {color} {item} দাও",
+    "দয়া করে পুতুলকে {color} {item} দাও"
+   ],
+   "slots": {
+    "color": [
+     {
+      "text": "লাল",
+      "value": "#d62839"
+     },
+     {
+      "text": "নীল",
+      "value": "#2a6fdb"
+     },
+     {
+      "text": "হলুদ",
+      "value": "#f2c230"
+     },
+     {
+      "text": "সবুজ",
+      "value": "#2e9e5b"
+     },
+     {
+      "text": "বেগুনি",
+      "value": "#8a4fd1"
+     },
+     {
+      "text": "গোলাপি",
+      "value": "#ff5fa2"
+     },
+     {
+      "text": "কালো",
+      "value": "#2d2d2d"
+     },
+     {
+      "text": "কমলা",
+      "value": "#f57c1f"
+     }
+    ],
+    "item": [
+     {
+      "text": "ছাতা",
+      "kind": "umbrella"
+     },
+     {
+      "text": "ফিতা",
+      "kind": "ribbon"
+     },
+     {
+      "text": "টুপি",
+      "kind": "hat"
+     },
+     {
+      "text": "জুতা",
+      "kind": "shoes"
+     },
+     {
+      "text": "মালা",
+      "kind": "necklace"
+     }
+    ]
+   },
+   "roundsToComplete": 10,
+   "startRung": 3
+  },
+  {
+   "id": "L94",
+   "title": "সাজের ঘর • পর্ব",
+   "story": "পুতুলকে সুন্দর সাজানোর পালা। সঠিক রঙ আর নাম মিলিয়ে পুতুল সাজাই।",
+   "rungs": [
+    "{color} {item}",
+    "{color} {item} পরাও",
+    "পুতুলের জন্য {color} {item} পরাও",
+    "সাবধানে পুতুলের জন্য {color} {item} পরাও"
+   ],
+   "slots": {
+    "color": [
+     {
+      "text": "লাল",
+      "value": "#d62839"
+     },
+     {
+      "text": "নীল",
+      "value": "#2a6fdb"
+     },
+     {
+      "text": "হলুদ",
+      "value": "#f2c230"
+     },
+     {
+      "text": "সবুজ",
+      "value": "#2e9e5b"
+     },
+     {
+      "text": "বেগুনি",
+      "value": "#8a4fd1"
+     },
+     {
+      "text": "গোলাপি",
+      "value": "#ff5fa2"
+     },
+     {
+      "text": "কালো",
+      "value": "#2d2d2d"
+     },
+     {
+      "text": "কমলা",
+      "value": "#f57c1f"
+     }
+    ],
+    "item": [
+     {
+      "text": "ফুল",
+      "kind": "flower"
+     },
+     {
+      "text": "জামা",
+      "kind": "dress"
+     },
+     {
+      "text": "চুড়ি",
+      "kind": "bangles"
+     },
+     {
+      "text": "চশমা",
+      "kind": "glasses"
+     },
+     {
+      "text": "বেলুন",
+      "kind": "balloon"
+     }
+    ]
+   },
+   "roundsToComplete": 10,
+   "startRung": 3
+  },
+  {
+   "id": "L95",
+   "title": "পাখির ডাক • পর্ব",
+   "story": "পাখির ডাকে পুতুল গল্পের পথে এগোয়। আজকের পড়া একটু বেশি, সাবধানে চেষ্টা করি।",
+   "rungs": [
+    "{color} {item}",
+    "{color} {item} ও {color2} {item2}",
+    "পুতুলকে {color} {item} ও {color2} {item2} পরাও",
+    "আজ পুতুলকে {color} {item} ও {color2} {item2} পরাও"
+   ],
+   "slots": {
+    "color": [
+     {
+      "text": "লাল",
+      "value": "#d62839"
+     },
+     {
+      "text": "নীল",
+      "value": "#2a6fdb"
+     },
+     {
+      "text": "হলুদ",
+      "value": "#f2c230"
+     },
+     {
+      "text": "সবুজ",
+      "value": "#2e9e5b"
+     },
+     {
+      "text": "বেগুনি",
+      "value": "#8a4fd1"
+     },
+     {
+      "text": "গোলাপি",
+      "value": "#ff5fa2"
+     },
+     {
+      "text": "কালো",
+      "value": "#2d2d2d"
+     },
+     {
+      "text": "কমলা",
+      "value": "#f57c1f"
+     }
+    ],
+    "item": [
+     {
+      "text": "জুতা",
+      "kind": "shoes"
+     },
+     {
+      "text": "মালা",
+      "kind": "necklace"
+     },
+     {
+      "text": "ছাতা",
+      "kind": "umbrella"
+     },
+     {
+      "text": "ফিতা",
+      "kind": "ribbon"
+     },
+     {
+      "text": "টুপি",
+      "kind": "hat"
+     }
+    ]
+   },
+   "roundsToComplete": 10,
+   "startRung": 3
+  },
+  {
+   "id": "L96",
+   "title": "নদীর পাড় • পর্ব",
+   "story": "নদীর ধারে দাঁড়িয়ে নতুন জিনিস বাছি। একটা রঙিন জিনিস বাছি ও পড়া শেষ করি।",
+   "rungs": [
+    "{color} {item}",
+    "{color} {item} দাও",
+    "পুতুলকে {color} {item} দাও",
+    "দয়া করে পুতুলকে {color} {item} দাও"
+   ],
+   "slots": {
+    "color": [
+     {
+      "text": "লাল",
+      "value": "#d62839"
+     },
+     {
+      "text": "নীল",
+      "value": "#2a6fdb"
+     },
+     {
+      "text": "হলুদ",
+      "value": "#f2c230"
+     },
+     {
+      "text": "সবুজ",
+      "value": "#2e9e5b"
+     },
+     {
+      "text": "বেগুনি",
+      "value": "#8a4fd1"
+     },
+     {
+      "text": "গোলাপি",
+      "value": "#ff5fa2"
+     },
+     {
+      "text": "কালো",
+      "value": "#2d2d2d"
+     },
+     {
+      "text": "কমলা",
+      "value": "#f57c1f"
+     }
+    ],
+    "item": [
+     {
+      "text": "চশমা",
+      "kind": "glasses"
+     },
+     {
+      "text": "বেলুন",
+      "kind": "balloon"
+     },
+     {
+      "text": "ফুল",
+      "kind": "flower"
+     },
+     {
+      "text": "জামা",
+      "kind": "dress"
+     },
+     {
+      "text": "চুড়ি",
+      "kind": "bangles"
+     }
+    ]
+   },
+   "roundsToComplete": 10,
+   "startRung": 3
+  },
+  {
+   "id": "L97",
+   "title": "আমগাছের ছায়া • পর্ব",
+   "story": "গাছের ছায়ায় একটু বিশ্রাম ও পড়া। বাক্য পড়ে ঠিক জিনিসটি পুতুলকে দিই।",
+   "rungs": [
+    "{color} {item}",
+    "{color} {item} পরাও",
+    "পুতুলের জন্য {color} {item} পরাও",
+    "সাবধানে পুতুলের জন্য {color} {item} পরাও"
+   ],
+   "slots": {
+    "color": [
+     {
+      "text": "লাল",
+      "value": "#d62839"
+     },
+     {
+      "text": "নীল",
+      "value": "#2a6fdb"
+     },
+     {
+      "text": "হলুদ",
+      "value": "#f2c230"
+     },
+     {
+      "text": "সবুজ",
+      "value": "#2e9e5b"
+     },
+     {
+      "text": "বেগুনি",
+      "value": "#8a4fd1"
+     },
+     {
+      "text": "গোলাপি",
+      "value": "#ff5fa2"
+     },
+     {
+      "text": "কালো",
+      "value": "#2d2d2d"
+     },
+     {
+      "text": "কমলা",
+      "value": "#f57c1f"
+     }
+    ],
+    "item": [
+     {
+      "text": "ফিতা",
+      "kind": "ribbon"
+     },
+     {
+      "text": "টুপি",
+      "kind": "hat"
+     },
+     {
+      "text": "জুতা",
+      "kind": "shoes"
+     },
+     {
+      "text": "মালা",
+      "kind": "necklace"
+     },
+     {
+      "text": "ছাতা",
+      "kind": "umbrella"
+     }
+    ]
+   },
+   "roundsToComplete": 10,
+   "startRung": 3
+  },
+  {
+   "id": "L98",
+   "title": "সূর্যের আলো • পর্ব",
+   "story": "প্রভাতে রোদ দেখে পুতুলের সাজ ঠিক করি। ধীরেসুস্থে পড়ি, তারপর সাজের জিনিস বাছি।",
+   "rungs": [
+    "{color} {item}",
+    "{color} {item} ও {color2} {item2}",
+    "পুতুলকে {color} {item} ও {color2} {item2} পরাও",
+    "আজ পুতুলকে {color} {item} ও {color2} {item2} পরাও"
+   ],
+   "slots": {
+    "color": [
+     {
+      "text": "লাল",
+      "value": "#d62839"
+     },
+     {
+      "text": "নীল",
+      "value": "#2a6fdb"
+     },
+     {
+      "text": "হলুদ",
+      "value": "#f2c230"
+     },
+     {
+      "text": "সবুজ",
+      "value": "#2e9e5b"
+     },
+     {
+      "text": "বেগুনি",
+      "value": "#8a4fd1"
+     },
+     {
+      "text": "গোলাপি",
+      "value": "#ff5fa2"
+     },
+     {
+      "text": "কালো",
+      "value": "#2d2d2d"
+     },
+     {
+      "text": "কমলা",
+      "value": "#f57c1f"
+     }
+    ],
+    "item": [
+     {
+      "text": "জামা",
+      "kind": "dress"
+     },
+     {
+      "text": "চুড়ি",
+      "kind": "bangles"
+     },
+     {
+      "text": "চশমা",
+      "kind": "glasses"
+     },
+     {
+      "text": "বেলুন",
+      "kind": "balloon"
+     },
+     {
+      "text": "ফুল",
+      "kind": "flower"
+     }
+    ]
+   },
+   "roundsToComplete": 10,
+   "startRung": 3
+  },
+  {
+   "id": "L99",
+   "title": "বাজারের ভিড় • পর্ব",
+   "story": "বাজারে সবাই জিনিস বাছছে। সঠিক রঙ আর নাম মিলিয়ে পুতুল সাজাই।",
+   "rungs": [
+    "{color} {item}",
+    "{color} {item} দাও",
+    "পুতুলকে {color} {item} দাও",
+    "দয়া করে পুতুলকে {color} {item} দাও"
+   ],
+   "slots": {
+    "color": [
+     {
+      "text": "লাল",
+      "value": "#d62839"
+     },
+     {
+      "text": "নীল",
+      "value": "#2a6fdb"
+     },
+     {
+      "text": "হলুদ",
+      "value": "#f2c230"
+     },
+     {
+      "text": "সবুজ",
+      "value": "#2e9e5b"
+     },
+     {
+      "text": "বেগুনি",
+      "value": "#8a4fd1"
+     },
+     {
+      "text": "গোলাপি",
+      "value": "#ff5fa2"
+     },
+     {
+      "text": "কালো",
+      "value": "#2d2d2d"
+     },
+     {
+      "text": "কমলা",
+      "value": "#f57c1f"
+     }
+    ],
+    "item": [
+     {
+      "text": "মালা",
+      "kind": "necklace"
+     },
+     {
+      "text": "ছাতা",
+      "kind": "umbrella"
+     },
+     {
+      "text": "ফিতা",
+      "kind": "ribbon"
+     },
+     {
+      "text": "টুপি",
+      "kind": "hat"
+     },
+     {
+      "text": "জুতা",
+      "kind": "shoes"
+     }
+    ]
+   },
+   "roundsToComplete": 10,
+   "startRung": 3
+  },
+  {
+   "id": "L100",
+   "title": "মেলার আনন্দ • চূড়া",
+   "story": "মেলায় আনন্দের শেষ প্রস্তুতি নি। আজকের পড়া একটু বেশি, সাবধানে চেষ্টা করি।",
+   "rungs": [
+    "{color} {item}",
+    "{color} {item} পরাও",
+    "পুতুলের জন্য {color} {item} পরাও",
+    "সাবধানে পুতুলের জন্য {color} {item} পরাও"
+   ],
+   "slots": {
+    "color": [
+     {
+      "text": "লাল",
+      "value": "#d62839"
+     },
+     {
+      "text": "নীল",
+      "value": "#2a6fdb"
+     },
+     {
+      "text": "হলুদ",
+      "value": "#f2c230"
+     },
+     {
+      "text": "সবুজ",
+      "value": "#2e9e5b"
+     },
+     {
+      "text": "বেগুনি",
+      "value": "#8a4fd1"
+     },
+     {
+      "text": "গোলাপি",
+      "value": "#ff5fa2"
+     },
+     {
+      "text": "কালো",
+      "value": "#2d2d2d"
+     },
+     {
+      "text": "কমলা",
+      "value": "#f57c1f"
+     }
+    ],
+    "item": [
+     {
+      "text": "বেলুন",
+      "kind": "balloon"
+     },
+     {
+      "text": "ফুল",
+      "kind": "flower"
+     },
+     {
+      "text": "জামা",
+      "kind": "dress"
+     },
+     {
+      "text": "চুড়ি",
+      "kind": "bangles"
+     },
+     {
+      "text": "চশমা",
+      "kind": "glasses"
+     }
+    ]
+   },
+   "roundsToComplete": 10,
+   "startRung": 3
   }
  ]
 }

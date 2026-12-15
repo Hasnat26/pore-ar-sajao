@@ -24,7 +24,7 @@ A short Bengali sentence appears with a doll. The child reads it, then drags the
 
 ## Features
 
-- **10 story levels** following a doll on the way to a village fair
+- **100 story levels** following a doll on the way to a village fair
 - **10 dress-up items** in eight colours, from shoes and bangles to an umbrella and flower
 - **Growing reading challenge:** sentences progress from two words to longer class-one sentences; later levels ask for two items
 - **Gentle adaptive difficulty:** clean rounds increase the challenge; mistakes ease it
