@@ -10,10 +10,10 @@
   <text x="64" y="77" fill="#9d5360" font-family="Arial,sans-serif" font-size="16" font-weight="700" letter-spacing="3">BENGALI READING GAME</text>
   <text x="64" y="151" fill="#182344" font-family="Arial,sans-serif" font-size="58" font-weight="700">Pore Ar Sajao</text>
   <text x="64" y="201" fill="#46516d" font-family="Arial,sans-serif" font-size="26">Read a sentence. Dress the doll. Learn through play.</text>
-  <rect x="64" y="246" width="142" height="42" rx="21" fill="#182344"/>
-  <text x="135" y="273" text-anchor="middle" fill="#fff" font-family="Arial,sans-serif" font-size="15" font-weight="700">10 STORY LEVELS</text>
-  <rect x="220" y="246" width="154" height="42" rx="21" fill="#fff" stroke="#e9b5aa"/>
-  <text x="297" y="273" text-anchor="middle" fill="#804957" font-family="Arial,sans-serif" font-size="15" font-weight="700">BENGALI + PLAY</text>
+  <rect x="64" y="246" width="158" height="42" rx="21" fill="#182344"/>
+  <text x="143" y="273" text-anchor="middle" fill="#fff" font-family="Arial,sans-serif" font-size="15" font-weight="700">100 STORY LEVELS</text>
+  <rect x="236" y="246" width="154" height="42" rx="21" fill="#fff" stroke="#e9b5aa"/>
+  <text x="313" y="273" text-anchor="middle" fill="#804957" font-family="Arial,sans-serif" font-size="15" font-weight="700">BENGALI + PLAY</text>
   <rect x="844" y="56" width="262" height="250" rx="28" fill="#fff" stroke="#edc6bc" stroke-width="2"/>
   <circle cx="975" cy="123" r="44" fill="#efb994"/>
   <path d="M934 119c2-42 76-54 84 1-13-14-26-20-42-20-13 0-28 7-42 19Z" fill="#392f3d"/>
