@@ -12,7 +12,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-25324b?style=for-the-badge)](LICENSE)
 [![Bengali learning game](https://img.shields.io/badge/Language-Bengali-168a78?style=for-the-badge)](#overview)
 
-[Overview](#overview) · [Features](#features) · [Run locally](#run-locally) · [Change the sentences](#change-the-sentences)
+[Overview](#overview) · [Features](#features) · [Architecture](#system-architecture) · [Run locally](#run-locally) · [Change the sentences](#change-the-sentences)
 
 </div>
 
@@ -28,8 +28,37 @@ A short Bengali sentence appears with a doll. The child reads it, then drags the
 - **10 dress-up items** in eight colours, from shoes and bangles to an umbrella and flower
 - **Growing reading challenge:** sentences progress from two words to longer class-one sentences; later levels ask for two items
 - **Gentle adaptive difficulty:** clean rounds increase the challenge; mistakes ease it
-- **Private and child-friendly:** no sound, microphone, sign-in or ads; progress stays in browser storage on that device
+- **Private and child-friendly:** no microphone, sign-in or ads; progress stays in browser storage on that device
 - **Responsive play:** works on phones, tablets and computers in modern browsers
+
+## System architecture
+
+The game runs in the browser using HTML, CSS and JavaScript modules. Level content is loaded from JSON, and progress is stored locally when browser storage is available.
+
+```mermaid
+flowchart TD
+    Page["HTML + CSS"] --> Main["Browser entry point"]
+    Levels["Level data · JSON"] --> Main
+    Main --> Game["Game and screen flow"]
+    Main --> Progress["Progress manager"]
+    Game --> Content["Sentence generation and choices"]
+    Game --> Difficulty["Adaptive difficulty"]
+    Game --> Stage["SVG doll and drag-and-drop"]
+    Main --> Sound["Web Audio sound effects"]
+    Game --> Progress
+    Progress <--> Storage[("Local browser storage")]
+
+    classDef input fill:#0e7490,stroke:#67e8f9,color:#ffffff
+    classDef engine fill:#166534,stroke:#86efac,color:#ffffff
+    classDef art fill:#92400e,stroke:#fcd34d,color:#ffffff
+    classDef data fill:#6b21a8,stroke:#d8b4fe,color:#ffffff
+    class Page,Main input
+    class Game,Content,Difficulty engine
+    class Stage,Sound art
+    class Levels,Progress,Storage data
+```
+
+Level definitions live in [data/levels.json](data/levels.json). The game assembles sentences, adjusts difficulty and renders the doll with SVG. Progress falls back to memory when local storage is unavailable. Sound effects are synthesized in the browser.
 
 ## Run locally
 
