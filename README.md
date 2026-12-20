@@ -6,7 +6,7 @@
 
 # Pore Ar Sajao · Read &amp; Dress
 
-**A playful Bengali reading game for young children. Read the sentence, find the item and dress the doll.**
+**A playful Bengali reading game for young children. Read a sentence, choose the matching item and dress the doll.**
 
 [![Play in browser](https://img.shields.io/badge/Play-In%20Your%20Browser-2563eb?style=for-the-badge&logo=githubpages&logoColor=white)](https://hasnat26.github.io/pore-ar-sajao/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-25324b?style=for-the-badge)](LICENSE)
@@ -20,7 +20,13 @@
 
 ## Overview
 
-A short Bengali sentence appears with a doll. The child reads it, then drags the named item—such as a red hat or blue shoes—onto the doll. Correct choices move the story forward; finishing a level unlocks the next one.
+A short Bengali sentence appears with a doll. Read it, then drag the matching item onto the doll or click the item and click the doll. Correct choices move the story forward; finishing a level unlocks the next one.
+
+**[Play Pore Ar Sajao in your browser](https://hasnat26.github.io/pore-ar-sajao/)** — no installation or account needed.
+
+On a laptop, type a doll name in Bengali or English and select **শুরু করি**. Use the mouse to drag or click, or use Tab and Enter to select an item and the doll. On a touchscreen, drag or tap.
+
+Progress is saved in the current browser when storage is available. To transfer it to another device, hold **অভিভাবক** for two seconds and copy the progress code, then import it on the other device.
 
 ## Features
 
@@ -29,7 +35,7 @@ A short Bengali sentence appears with a doll. The child reads it, then drags the
 - **Growing reading challenge:** sentences progress from two words to longer class-one sentences; later levels ask for two items
 - **Gentle adaptive difficulty:** clean rounds increase the challenge; mistakes ease it
 - **Private and child-friendly:** no microphone, sign-in or ads; progress stays in browser storage on that device
-- **Responsive play:** works on phones, tablets and computers in modern browsers
+- **Desktop and touch controls:** mouse drag, click-to-select, keyboard and touchscreen play
 
 ## System architecture
 
