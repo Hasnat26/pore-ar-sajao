@@ -1,16 +1,12 @@
 <div align="center">
 
-<a href="https://hasnat26.github.io/pore-ar-sajao/">
-  <img src="assets/social/cover.svg" alt="Pore Ar Sajao: a Bengali reading game where children read a sentence and dress a doll" width="100%">
-</a>
+# পড়ো আর সাজাও
 
-# Pore Ar Sajao · Read &amp; Dress
+**বাংলা পড়ার মজার খেলা · বাক্য পড়ো, সঠিক জিনিস বাছো, পুতুল সাজাও।**
 
-**A playful Bengali reading game for young children. Read a sentence, choose the matching item and dress the doll.**
-
-[![Play in browser](https://img.shields.io/badge/Play-In%20Your%20Browser-2563eb?style=for-the-badge&logo=githubpages&logoColor=white)](https://hasnat26.github.io/pore-ar-sajao/)
+[![পড়ো আর সাজাও · ১০০ পর্ব](https://img.shields.io/badge/%E0%A6%AA%E0%A6%A1%E0%A6%BC%E0%A7%8B%20%E0%A6%86%E0%A6%B0%20%E0%A6%B8%E0%A6%BE%E0%A6%9C%E0%A6%BE%E0%A6%93-%E0%A7%A7%E0%A7%A6%E0%A7%A6%20%E0%A6%AA%E0%A6%B0%E0%A7%8D%E0%A6%AC-168a78?style=for-the-badge)](https://hasnat26.github.io/pore-ar-sajao/)
+[![এখনই খেলুন](https://img.shields.io/badge/%E0%A6%8F%E0%A6%96%E0%A6%A8%E0%A6%87%20%E0%A6%96%E0%A7%87%E0%A6%B2%E0%A7%81%E0%A6%A8-%E0%A6%AC%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%89%E0%A6%9C%E0%A6%BE%E0%A6%B0%E0%A7%87-2563eb?style=for-the-badge)](https://hasnat26.github.io/pore-ar-sajao/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-25324b?style=for-the-badge)](LICENSE)
-[![Bengali learning game](https://img.shields.io/badge/Language-Bengali-168a78?style=for-the-badge)](#overview)
 
 [Overview](#overview) · [Features](#features) · [Architecture](#system-architecture) · [Run locally](#run-locally) · [Change the sentences](#change-the-sentences)
 
