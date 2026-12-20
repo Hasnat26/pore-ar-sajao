@@ -1,5 +1,7 @@
 <div align="center">
 
+[![পড়ো আর সাজাও গেমের দৃশ্য](assets/social/gameplay.jpg)](https://hasnat26.github.io/pore-ar-sajao/)
+
 # পড়ো আর সাজাও
 
 **বাংলা পড়ার মজার খেলা · বাক্য পড়ো, সঠিক জিনিস বাছো, পুতুল সাজাও।**
