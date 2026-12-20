@@ -206,69 +206,119 @@ export function createStage(root) {
     return { cx: c.x, cy: c.y, rx: DOLL_AREA.rx * m.a, ry: DOLL_AREA.ry * m.d };
   }
 
+  // Mouse, touch and keyboard share the same selection and drop path.
+  let selected = null;
+  let selectCallback = () => {};
+  svg.setAttribute('role', 'button');
+  svg.setAttribute('tabindex', '0');
+  svg.setAttribute('aria-label', 'পুতুলে নির্বাচিত জিনিস পরাও');
+
+  function selectItem(item) {
+    selected = item;
+    tray.querySelectorAll('.item').forEach((el) => {
+      const active = Boolean(item && el.dataset.key === keyOf(item));
+      el.classList.toggle('selected', active);
+      el.setAttribute('aria-pressed', String(active));
+    });
+    selectCallback(item);
+  }
+
+  function choose(item) {
+    if (!draggable || !item) return;
+    selectItem(null);
+    dropCallback(item, true);
+  }
+
+  svg.addEventListener('click', () => choose(selected));
+  svg.addEventListener('keydown', (e) => {
+    if (e.key === 'Enter' || e.key === ' ') {
+      e.preventDefault();
+      choose(selected);
+    }
+  });
+  tray.addEventListener('click', (e) => {
+    // Native buttons emit detail=0 for keyboard and assistive-technology activation.
+    if (e.detail !== 0) return;
+    const el = e.target.closest('.item');
+    if (!el || !draggable || el.classList.contains('used')) return;
+    const item = items.find((i) => keyOf(i) === el.dataset.key);
+    if (item) {
+      selectItem(item);
+      svg.focus({ preventScroll: true });
+    }
+  });
+
   tray.addEventListener('pointerdown', (e) => {
     const el = e.target.closest('.item');
-    if (!el || !draggable) return;
-    e.preventDefault();
-    if (el.classList.contains('used')) return;
+    if (!el || !draggable || !e.isPrimary || e.button !== 0 || el.classList.contains('used')) return;
     const item = items.find((i) => keyOf(i) === el.dataset.key);
+    if (!item) return;
+    e.preventDefault();
+    if (e.pointerType === 'mouse') el.focus({ preventScroll: true });
     const box = el.getBoundingClientRect();
     const ghost = el.cloneNode(true);
     ghost.classList.add('ghost');
+    ghost.setAttribute('aria-hidden', 'true');
     ghost.style.cssText = `position:fixed;left:${box.left}px;top:${box.top}px;width:${box.width}px;height:${box.height}px;pointer-events:none;z-index:60;`;
     document.body.append(ghost);
     el.classList.add('lifted');
     el.setPointerCapture?.(e.pointerId);
     const offX = e.clientX - box.left;
     const offY = e.clientY - box.top;
-
-    const centre = (ev) => ({ x: ev.clientX - offX + box.width / 2, y: ev.clientY - offY + box.height / 2 });
-    const over = (ev) => hitTestHead(centre(ev), dollOnScreen());
+    const startX = e.clientX;
+    const startY = e.clientY;
+    let moved = false;
+    // Hit-test the pointer in viewport coordinates, including at browser zoom.
+    const over = (ev) => hitTestHead({ x: ev.clientX, y: ev.clientY }, dollOnScreen());
 
     const move = (ev) => {
+      if (ev.pointerId !== e.pointerId) return;
+      moved ||= Math.hypot(ev.clientX - startX, ev.clientY - startY) > 6;
       ghost.style.left = `${ev.clientX - offX}px`;
       ghost.style.top = `${ev.clientY - offY}px`;
-      svg.classList.toggle('hot', over(ev));
+      svg.classList.toggle('hot', moved && over(ev));
     };
     const end = (ev) => {
+      if (ev.pointerId !== e.pointerId) return;
       el.removeEventListener('pointermove', move);
       el.removeEventListener('pointerup', end);
       el.removeEventListener('pointercancel', end);
+      el.removeEventListener('lostpointercapture', end);
       svg.classList.remove('hot');
       el.classList.remove('lifted');
-      const dropped = ev.type === 'pointerup';
-      const onHead = dropped && over(ev);
-      if (onHead) {
-        ghost.remove();
-      } else {
-        ghost.style.transition = 'left .25s ease, top .25s ease';
-        ghost.style.left = `${box.left}px`;
-        ghost.style.top = `${box.top}px`;
-        setTimeout(() => ghost.remove(), 280);
-      }
-      if (dropped && item) dropCallback(item, onHead);
+      ghost.remove();
+      if (ev.type !== 'pointerup' || !draggable) return;
+      const dragged = moved || Math.hypot(ev.clientX - startX, ev.clientY - startY) > 6;
+      if (!dragged) selectItem(item);
+      else if (over(ev)) choose(item);
     };
     el.addEventListener('pointermove', move);
     el.addEventListener('pointerup', end);
     el.addEventListener('pointercancel', end);
+    el.addEventListener('lostpointercapture', end);
   });
 
   return {
     setItems(next) {
+      selectItem(null);
       items = next;
       tray.innerHTML = next
         .map(
           (i) =>
-            `<button type="button" class="item" data-key="${keyOf(i)}" aria-label="${ITEM_ART[i.kind]?.name ?? ''}"><svg viewBox="0 0 120 90" aria-hidden="true">${itemInner(i)}</svg></button>`,
+            `<button type="button" class="item" aria-pressed="false" data-key="${keyOf(i)}" aria-label="${ITEM_ART[i.kind]?.name ?? ''}"><svg viewBox="0 0 120 90" aria-hidden="true">${itemInner(i)}</svg></button>`,
         )
         .join('');
     },
     setDraggable(on) {
       draggable = on;
+      if (!on) selectItem(null);
       stage.classList.toggle('can-drag', on);
     },
     onDrop(cb) {
       dropCallback = cb;
+    },
+    onSelect(cb) {
+      selectCallback = cb;
     },
     wear(item) {
       wornByKind.set(item.kind, item.color);
@@ -285,6 +335,7 @@ export function createStage(root) {
     },
     markUsed(item) {
       tray.querySelector(`[data-key="${keyOf(item)}"]`)?.classList.add('used');
+      selectItem(null);
     },
     shake(item) {
       const el = tray.querySelector(`[data-key="${keyOf(item)}"]`);
