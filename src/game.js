@@ -31,9 +31,12 @@ export function startGame({ root, levels, progress, sfx, rng }) {
     root.innerHTML = `
       <main class="screen name">
         <h1>পড়ো আর সাজাও</h1>
-        <label for="doll-name">তোমার পুতুলের নাম কী?</label>
-        <input id="doll-name" maxlength="20" autocomplete="off" placeholder="যেমন: মিলি">
-        <button class="big" id="start" type="button">শুরু করি</button>
+        <form id="name-form">
+          <label for="doll-name">তোমার পুতুলের নাম কী?</label>
+          <input id="doll-name" maxlength="20" autocomplete="off" placeholder="মিলি / Millie" aria-describedby="name-help" required>
+          <small id="name-help">বাংলা বা English যেকোনো ভাষায় নাম লিখতে পারো।</small>
+          <button class="big" id="start" type="submit">শুরু করি</button>
+        </form>
       </main>`;
     const input = root.querySelector('#doll-name');
     const submit = () => {
@@ -42,8 +45,10 @@ export function startGame({ root, levels, progress, sfx, rng }) {
       progress.setName(value);
       go(screenMap);
     };
-    root.querySelector('#start').onclick = submit;
-    input.onkeydown = (e) => e.key === 'Enter' && submit();
+    root.querySelector('#name-form').onsubmit = (e) => {
+      e.preventDefault();
+      submit();
+    };
   }
 
   // ----------------------------------------------------------------- map
@@ -51,7 +56,8 @@ export function startGame({ root, levels, progress, sfx, rng }) {
     const p = progress.get();
     root.innerHTML = `
       <main class="screen map">
-        <header><h1>পড়ো আর সাজাও</h1><p class="who">পুতুল: <b>${esc(p.name)}</b></p></header>
+        <header><h1>পড়ো আর সাজাও</h1><p class="who">পুতুল: <b>${esc(p.name)}</b> · খোলা পর্ব: ${Math.min(p.unlocked, levels.length)}/${levels.length}</p></header>
+        <button type="button" class="parent-open" id="parent-open">অভিভাবক (২ সেকেন্ড চেপে ধরুন)</button>
         <div class="cards">
           ${levels
             .map((l, i) => {
@@ -65,7 +71,6 @@ export function startGame({ root, levels, progress, sfx, rng }) {
             })
             .join('')}
         </div>
-        <button type="button" class="parent-open" id="parent-open">অভিভাবক (২ সেকেন্ড চেপে ধরুন)</button>
         <div id="panel"></div>
       </main>`;
     root.querySelectorAll('.card:not([disabled])').forEach((card) => {
@@ -73,6 +78,9 @@ export function startGame({ root, levels, progress, sfx, rng }) {
     });
     const opener = root.querySelector('#parent-open');
     let timer = null;
+    opener.addEventListener('click', (e) => {
+      if (e.detail === 0) showParentPanel();
+    });
     opener.onpointerdown = () => {
       timer = setTimeout(showParentPanel, 2000);
     };
@@ -84,6 +92,7 @@ export function startGame({ root, levels, progress, sfx, rng }) {
     panel.innerHTML = `
       <div class="overlay"><div class="sheet">
         <h2>অভিভাবকের জন্য</h2>
+        <p>ফোন ও ল্যাপটপের মধ্যে অগ্রগতি নিতে এক ডিভাইসের কোড কপি করে অন্যটিতে বসান।</p>
         <label for="code-out">অগ্রগতির কোড (অন্য ডিভাইসে নিতে কপি করুন)</label>
         <textarea id="code-out" readonly rows="3">${esc(progress.exportCode())}</textarea>
         <label for="code-in">অন্য ডিভাইস থেকে কোড বসান</label>
@@ -148,8 +157,8 @@ export function startGame({ root, levels, progress, sfx, rng }) {
     const wordEls = () => [...wordsEl.querySelectorAll('.w')];
     const readHint = () =>
       sentence.answer.length > 1
-        ? 'বাক্যটা পড়ো, তারপর দুটো জিনিসই টেনে পুতুলকে দাও'
-        : 'বাক্যটা পড়ো, তারপর ঠিক জিনিসটা টেনে পুতুলকে দাও';
+        ? 'বাক্যটা পড়ো। দুটো জিনিস টেনে দাও, অথবা একেকটি বেছে পুতুলে ক্লিক করো।'
+        : 'বাক্যটা পড়ো। জিনিসটি টেনে দাও, অথবা বেছে পুতুলে ক্লিক করো।';
 
     function pulse() {
       const els = wordEls();
@@ -172,6 +181,10 @@ export function startGame({ root, levels, progress, sfx, rng }) {
       wordsEl.innerHTML = sentence.words.map((w) => `<span class="w">${esc(w)}</span>`).join('');
       hint(readHint());
     }
+
+    stage.onSelect((item) => {
+      if (item && alive && !roundOver) hint('এবার পুতুলে ক্লিক করো বা Enter চাপো।');
+    });
 
     stage.onDrop((item, onDoll) => {
       if (!alive || roundOver || !onDoll) return;
